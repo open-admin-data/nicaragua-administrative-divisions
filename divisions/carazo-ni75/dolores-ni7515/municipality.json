@@ -1,0 +1,45 @@
+{
+  "id": "NI7515",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Dolores",
+    "en": "Dolores",
+    "slug": "dolores-ni7515"
+  },
+  "code": {
+    "id": "NI7515",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI75",
+    "level": 1,
+    "name": {
+      "local": "Carazo",
+      "en": "Carazo",
+      "slug": "carazo-ni75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.855",
+    "lon": "-86.217"
+  },
+  "metadata": {},
+  "source": {}
+}

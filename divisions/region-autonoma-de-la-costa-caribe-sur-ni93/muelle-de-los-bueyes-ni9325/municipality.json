@@ -1,0 +1,45 @@
+{
+  "id": "NI9325",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Muelle de Los Bueyes",
+    "en": "Muelle de Los Bueyes",
+    "slug": "muelle-de-los-bueyes-ni9325"
+  },
+  "code": {
+    "id": "NI9325",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI93",
+    "level": 1,
+    "name": {
+      "local": "Región Autónoma de la Costa Caribe Sur",
+      "en": "Region Autonoma de la Costa Caribe Sur",
+      "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.145",
+    "lon": "-84.562"
+  },
+  "metadata": {},
+  "source": {}
+}

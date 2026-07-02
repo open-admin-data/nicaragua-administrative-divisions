@@ -1,0 +1,45 @@
+{
+  "id": "NI0540",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santa María",
+    "en": "Santa Maria",
+    "slug": "santa-maria-ni0540"
+  },
+  "code": {
+    "id": "NI0540",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI05",
+    "level": 1,
+    "name": {
+      "local": "Nueva Segovia",
+      "en": "Nueva Segovia",
+      "slug": "nueva-segovia-ni05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.719",
+    "lon": "-86.708"
+  },
+  "metadata": {},
+  "source": {}
+}

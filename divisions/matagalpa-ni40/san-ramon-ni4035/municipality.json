@@ -1,0 +1,45 @@
+{
+  "id": "NI4035",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Ramón",
+    "en": "San Ramon",
+    "slug": "san-ramon-ni4035"
+  },
+  "code": {
+    "id": "NI4035",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI40",
+    "level": 1,
+    "name": {
+      "local": "Matagalpa",
+      "en": "Matagalpa",
+      "slug": "matagalpa-ni40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.914",
+    "lon": "-85.747"
+  },
+  "metadata": {},
+  "source": {}
+}

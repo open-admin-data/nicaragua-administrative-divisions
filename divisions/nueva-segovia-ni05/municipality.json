@@ -1,0 +1,542 @@
+[
+  {
+    "id": "NI0550",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ciudad Antigua",
+      "en": "Ciudad Antigua",
+      "slug": "ciudad-antigua-ni0550"
+    },
+    "code": {
+      "id": "NI0550",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.648",
+      "lon": "-86.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dipilto",
+      "en": "Dipilto",
+      "slug": "dipilto-ni0530"
+    },
+    "code": {
+      "id": "NI0530",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.738",
+      "lon": "-86.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jalapa",
+      "en": "Jalapa",
+      "slug": "jalapa-ni0505"
+    },
+    "code": {
+      "id": "NI0505",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.931",
+      "lon": "-86.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0515",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jícaro",
+      "en": "Jicaro",
+      "slug": "jicaro-ni0515"
+    },
+    "code": {
+      "id": "NI0515",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.724",
+      "lon": "-86.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0535",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Macuelizo",
+      "en": "Macuelizo",
+      "slug": "macuelizo-ni0535"
+    },
+    "code": {
+      "id": "NI0535",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.682",
+      "lon": "-86.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0525",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mozonte",
+      "en": "Mozonte",
+      "slug": "mozonte-ni0525"
+    },
+    "code": {
+      "id": "NI0525",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.678",
+      "lon": "-86.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Murra",
+      "en": "Murra",
+      "slug": "murra-ni0510"
+    },
+    "code": {
+      "id": "NI0510",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.791",
+      "lon": "-85.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0545",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ocotal",
+      "en": "Ocotal",
+      "slug": "ocotal-ni0545"
+    },
+    "code": {
+      "id": "NI0545",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.642",
+      "lon": "-86.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0555",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Quilalí",
+      "en": "Quilali",
+      "slug": "quilali-ni0555"
+    },
+    "code": {
+      "id": "NI0555",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.572",
+      "lon": "-86.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Fernando",
+      "en": "San Fernando",
+      "slug": "san-fernando-ni0520"
+    },
+    "code": {
+      "id": "NI0520",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.744",
+      "lon": "-86.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0540",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa María",
+      "en": "Santa Maria",
+      "slug": "santa-maria-ni0540"
+    },
+    "code": {
+      "id": "NI0540",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.719",
+      "lon": "-86.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0560",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Wiwilí de Nueva Segovia",
+      "en": "Wiwili de Nueva Segovia",
+      "slug": "wiwili-de-nueva-segovia-ni0560"
+    },
+    "code": {
+      "id": "NI0560",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.68",
+      "lon": "-85.865"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

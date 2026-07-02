@@ -1,0 +1,45 @@
+{
+  "id": "NI1005",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Wiwilí de Jinotega",
+    "en": "Wiwili de Jinotega",
+    "slug": "wiwili-de-jinotega-ni1005"
+  },
+  "code": {
+    "id": "NI1005",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI10",
+    "level": 1,
+    "name": {
+      "local": "Jinotega",
+      "en": "Jinotega",
+      "slug": "jinotega-ni10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.02",
+    "lon": "-85.468"
+  },
+  "metadata": {},
+  "source": {}
+}

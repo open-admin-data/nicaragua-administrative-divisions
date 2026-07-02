@@ -1,0 +1,45 @@
+# Nicaragua Administrative Divisions — Full Reference
+
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Per-Department Data Files
+
+- [Boaco](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/boaco-ni50.txt) — 6 municipalitys
+- [Carazo](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/carazo-ni75.txt) — 8 municipalitys
+- [Chinandega](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/chinandega-ni30.txt) — 13 municipalitys
+- [Chontales](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/chontales-ni65.txt) — 10 municipalitys
+- [Esteli](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/esteli-ni25.txt) — 6 municipalitys
+- [Granada](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/granada-ni70.txt) — 4 municipalitys
+- [Jinotega](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/jinotega-ni10.txt) — 8 municipalitys
+- [Leon](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/leon-ni35.txt) — 10 municipalitys
+- [Madriz](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/madriz-ni20.txt) — 9 municipalitys
+- [Managua](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/managua-ni55.txt) — 9 municipalitys
+- [Masaya](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/masaya-ni60.txt) — 9 municipalitys
+- [Matagalpa](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/matagalpa-ni40.txt) — 13 municipalitys
+- [Nueva Segovia](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/nueva-segovia-ni05.txt) — 12 municipalitys
+- [Region Autonoma Costa Caribe Norte](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/region-autonoma-costa-caribe-norte-ni91.txt) — 8 municipalitys
+- [Region Autonoma de la Costa Caribe Sur](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/region-autonoma-de-la-costa-caribe-sur-ni93.txt) — 12 municipalitys
+- [Rio San Juan](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/rio-san-juan-ni85.txt) — 6 municipalitys
+- [Rivas](https://github.com/open-admin-data/nicaragua-administrative-divisions/blob/main/docs/llms-full/rivas-ni80.txt) — 10 municipalitys
+
+## Summary
+
+| Department | Municipalitys | 
+|---|---|
+| Boaco | 6 | 
+| Carazo | 8 | 
+| Chinandega | 13 | 
+| Chontales | 10 | 
+| Esteli | 6 | 
+| Granada | 4 | 
+| Jinotega | 8 | 
+| Leon | 10 | 
+| Madriz | 9 | 
+| Managua | 9 | 
+| Masaya | 9 | 
+| Matagalpa | 13 | 
+| Nueva Segovia | 12 | 
+| Region Autonoma Costa Caribe Norte | 8 | 
+| Region Autonoma de la Costa Caribe Sur | 12 | 
+| Rio San Juan | 6 | 
+| Rivas | 10 | 

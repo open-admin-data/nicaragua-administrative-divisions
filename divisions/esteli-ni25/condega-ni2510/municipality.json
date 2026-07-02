@@ -1,0 +1,45 @@
+{
+  "id": "NI2510",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Condega",
+    "en": "Condega",
+    "slug": "condega-ni2510"
+  },
+  "code": {
+    "id": "NI2510",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI25",
+    "level": 1,
+    "name": {
+      "local": "Estelí",
+      "en": "Esteli",
+      "slug": "esteli-ni25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.341",
+    "lon": "-86.351"
+  },
+  "metadata": {},
+  "source": {}
+}

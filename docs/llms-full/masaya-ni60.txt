@@ -1,0 +1,54 @@
+# Masaya — Nicaragua Administrative Divisions
+
+> 9 municipalitys
+> Code: NI60
+> Coordinates: 11.994, -86.088
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Catarina
+
+Code: NI6035, Coordinates: 11.929, -86.07
+
+
+### La Concepción (La Concepcion)
+
+Code: NI6020, Coordinates: 11.956, -86.23
+
+
+### Masatepe
+
+Code: NI6025, Coordinates: 11.901, -86.153
+
+
+### Masaya
+
+Code: NI6010, Coordinates: 12.027, -86.072
+
+
+### Nandasmo
+
+Code: NI6030, Coordinates: 11.919, -86.12
+
+
+### Nindirí (Nindiri)
+
+Code: NI6005, Coordinates: 12.054, -86.152
+
+
+### Niquinohomo
+
+Code: NI6045, Coordinates: 11.88, -86.098
+
+
+### San Juan de Oriente
+
+Code: NI6040, Coordinates: 11.895, -86.07
+
+
+### Tisma
+
+Code: NI6015, Coordinates: 12.086, -86.017
+
+

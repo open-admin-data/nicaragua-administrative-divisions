@@ -1,0 +1,45 @@
+{
+  "id": "NI5520",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Villa El Carmen",
+    "en": "Villa El Carmen",
+    "slug": "villa-el-carmen-ni5520"
+  },
+  "code": {
+    "id": "NI5520",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI55",
+    "level": 1,
+    "name": {
+      "local": "Managua",
+      "en": "Managua",
+      "slug": "managua-ni55"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.016",
+    "lon": "-86.544"
+  },
+  "metadata": {},
+  "source": {}
+}

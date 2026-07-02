@@ -1,0 +1,45 @@
+{
+  "id": "NI3015",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cinco Pinos",
+    "en": "Cinco Pinos",
+    "slug": "cinco-pinos-ni3015"
+  },
+  "code": {
+    "id": "NI3015",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI30",
+    "level": 1,
+    "name": {
+      "local": "Chinandega",
+      "en": "Chinandega",
+      "slug": "chinandega-ni30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.208",
+    "lon": "-86.851"
+  },
+  "metadata": {},
+  "source": {}
+}

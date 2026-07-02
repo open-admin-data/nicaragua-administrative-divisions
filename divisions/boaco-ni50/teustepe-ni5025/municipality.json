@@ -1,0 +1,45 @@
+{
+  "id": "NI5025",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Teustepe",
+    "en": "Teustepe",
+    "slug": "teustepe-ni5025"
+  },
+  "code": {
+    "id": "NI5025",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI50",
+    "level": 1,
+    "name": {
+      "local": "Boaco",
+      "en": "Boaco",
+      "slug": "boaco-ni50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.417",
+    "lon": "-85.813"
+  },
+  "metadata": {},
+  "source": {}
+}

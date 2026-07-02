@@ -1,0 +1,45 @@
+{
+  "id": "NI6015",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Tisma",
+    "en": "Tisma",
+    "slug": "tisma-ni6015"
+  },
+  "code": {
+    "id": "NI6015",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI60",
+    "level": 1,
+    "name": {
+      "local": "Masaya",
+      "en": "Masaya",
+      "slug": "masaya-ni60"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI60",
+      "level": 1,
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.086",
+    "lon": "-86.017"
+  },
+  "metadata": {},
+  "source": {}
+}

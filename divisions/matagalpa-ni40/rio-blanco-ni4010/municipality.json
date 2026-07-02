@@ -1,0 +1,45 @@
+{
+  "id": "NI4010",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Río Blanco",
+    "en": "Rio Blanco",
+    "slug": "rio-blanco-ni4010"
+  },
+  "code": {
+    "id": "NI4010",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI40",
+    "level": 1,
+    "name": {
+      "local": "Matagalpa",
+      "en": "Matagalpa",
+      "slug": "matagalpa-ni40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.997",
+    "lon": "-85.221"
+  },
+  "metadata": {},
+  "source": {}
+}

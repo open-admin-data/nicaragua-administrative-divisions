@@ -1,0 +1,45 @@
+{
+  "id": "NI8005",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Tola",
+    "en": "Tola",
+    "slug": "tola-ni8005"
+  },
+  "code": {
+    "id": "NI8005",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI80",
+    "level": 1,
+    "name": {
+      "local": "Rivas",
+      "en": "Rivas",
+      "slug": "rivas-ni80"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.443",
+    "lon": "-85.991"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "NI5505",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Francisco Libre",
+    "en": "San Francisco Libre",
+    "slug": "san-francisco-libre-ni5505"
+  },
+  "code": {
+    "id": "NI5505",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI55",
+    "level": 1,
+    "name": {
+      "local": "Managua",
+      "en": "Managua",
+      "slug": "managua-ni55"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.458",
+    "lon": "-86.192"
+  },
+  "metadata": {},
+  "source": {}
+}

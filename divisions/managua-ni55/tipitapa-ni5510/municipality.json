@@ -1,0 +1,45 @@
+{
+  "id": "NI5510",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Tipitapa",
+    "en": "Tipitapa",
+    "slug": "tipitapa-ni5510"
+  },
+  "code": {
+    "id": "NI5510",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI55",
+    "level": 1,
+    "name": {
+      "local": "Managua",
+      "en": "Managua",
+      "slug": "managua-ni55"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.363",
+    "lon": "-86.028"
+  },
+  "metadata": {},
+  "source": {}
+}

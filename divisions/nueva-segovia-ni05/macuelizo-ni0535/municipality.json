@@ -1,0 +1,45 @@
+{
+  "id": "NI0535",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Macuelizo",
+    "en": "Macuelizo",
+    "slug": "macuelizo-ni0535"
+  },
+  "code": {
+    "id": "NI0535",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI05",
+    "level": 1,
+    "name": {
+      "local": "Nueva Segovia",
+      "en": "Nueva Segovia",
+      "slug": "nueva-segovia-ni05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.682",
+    "lon": "-86.619"
+  },
+  "metadata": {},
+  "source": {}
+}

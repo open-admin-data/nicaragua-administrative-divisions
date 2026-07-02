@@ -1,0 +1,45 @@
+{
+  "id": "NI5535",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Rafael del Sur",
+    "en": "San Rafael del Sur",
+    "slug": "san-rafael-del-sur-ni5535"
+  },
+  "code": {
+    "id": "NI5535",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI55",
+    "level": 1,
+    "name": {
+      "local": "Managua",
+      "en": "Managua",
+      "slug": "managua-ni55"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.836",
+    "lon": "-86.456"
+  },
+  "metadata": {},
+  "source": {}
+}

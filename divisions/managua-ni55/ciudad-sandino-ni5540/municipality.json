@@ -1,0 +1,45 @@
+{
+  "id": "NI5540",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ciudad Sandino",
+    "en": "Ciudad Sandino",
+    "slug": "ciudad-sandino-ni5540"
+  },
+  "code": {
+    "id": "NI5540",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI55",
+    "level": 1,
+    "name": {
+      "local": "Managua",
+      "en": "Managua",
+      "slug": "managua-ni55"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.144",
+    "lon": "-86.366"
+  },
+  "metadata": {},
+  "source": {}
+}

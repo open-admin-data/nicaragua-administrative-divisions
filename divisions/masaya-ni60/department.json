@@ -1,0 +1,33 @@
+{
+  "id": "NI60",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Masaya",
+    "en": "Masaya",
+    "slug": "masaya-ni60"
+  },
+  "code": {
+    "id": "NI60",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.994",
+    "lon": "-86.088"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/masaya-ni60/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}

@@ -1,0 +1,59 @@
+# Leon — Nicaragua Administrative Divisions
+
+> 10 municipalitys
+> Code: NI35
+> Coordinates: 12.558, -86.647
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Achuapa
+
+Code: NI3505, Coordinates: 13.045, -86.606
+
+
+### El Jicaral
+
+Code: NI3520, Coordinates: 12.625, -86.401
+
+
+### El Sauce
+
+Code: NI3510, Coordinates: 12.885, -86.555
+
+
+### La Paz Centro
+
+Code: NI3545, Coordinates: 12.388, -86.681
+
+
+### Larreynaga
+
+Code: NI3525, Coordinates: 12.646, -86.596
+
+
+### León (Leon)
+
+Code: NI3540, Coordinates: 12.36, -86.89
+
+
+### Nagarote
+
+Code: NI3550, Coordinates: 12.154, -86.635
+
+
+### Quezalguaque
+
+Code: NI3535, Coordinates: 12.55, -86.91
+
+
+### Santa Rosa del Peñón (Santa Rosa del Penon)
+
+Code: NI3515, Coordinates: 12.809, -86.368
+
+
+### Telica
+
+Code: NI3530, Coordinates: 12.611, -86.806
+
+

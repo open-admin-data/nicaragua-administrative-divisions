@@ -1,0 +1,45 @@
+{
+  "id": "NI8520",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Carlos",
+    "en": "San Carlos",
+    "slug": "san-carlos-ni8520"
+  },
+  "code": {
+    "id": "NI8520",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI85",
+    "level": 1,
+    "name": {
+      "local": "Río San Juan",
+      "en": "Rio San Juan",
+      "slug": "rio-san-juan-ni85"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI85",
+      "level": 1,
+      "name": {
+        "local": "Río San Juan",
+        "en": "Rio San Juan",
+        "slug": "rio-san-juan-ni85"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.178",
+    "lon": "-84.64"
+  },
+  "metadata": {},
+  "source": {}
+}

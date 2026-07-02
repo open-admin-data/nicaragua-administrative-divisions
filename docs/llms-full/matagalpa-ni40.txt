@@ -1,0 +1,74 @@
+# Matagalpa — Nicaragua Administrative Divisions
+
+> 13 municipalitys
+> Code: NI40
+> Coordinates: 12.94, -85.696
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Ciudad Darío (Ciudad Dario)
+
+Code: NI4065, Coordinates: 12.679, -86.164
+
+
+### El Tuma - La Dalia
+
+Code: NI4015, Coordinates: 13.116, -85.677
+
+
+### Esquipulas
+
+Code: NI4050, Coordinates: 12.706, -85.763
+
+
+### Matagalpa
+
+Code: NI4030, Coordinates: 12.93, -85.963
+
+
+### Matiguás (Matiguas)
+
+Code: NI4040, Coordinates: 12.86, -85.431
+
+
+### Muy Muy
+
+Code: NI4045, Coordinates: 12.756, -85.576
+
+
+### Rancho Grande
+
+Code: NI4005, Coordinates: 13.213, -85.495
+
+
+### Río Blanco (Rio Blanco)
+
+Code: NI4010, Coordinates: 12.997, -85.221
+
+
+### San Dionisio
+
+Code: NI4055, Coordinates: 12.775, -85.864
+
+
+### San Isidro
+
+Code: NI4020, Coordinates: 12.867, -86.218
+
+
+### San Ramón (San Ramon)
+
+Code: NI4035, Coordinates: 12.914, -85.747
+
+
+### Sébaco (Sebaco)
+
+Code: NI4025, Coordinates: 12.921, -86.094
+
+
+### Terrabona
+
+Code: NI4060, Coordinates: 12.725, -85.961
+
+

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "Nicaragua Administrative Divisions Dataset"
+version: "2026.07"
+date-released: "2026-07-02"
+url: "https://github.com/open-admin-data/nicaragua-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/nicaragua-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - nicaragua
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of Nicaragua's administrative hierarchy:
+  17 departments, 153 municipalitys.
+  Bilingual with coordinates and postal codes where available.

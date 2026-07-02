@@ -1,0 +1,45 @@
+{
+  "id": "NI3515",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santa Rosa del Peñón",
+    "en": "Santa Rosa del Penon",
+    "slug": "santa-rosa-del-penon-ni3515"
+  },
+  "code": {
+    "id": "NI3515",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI35",
+    "level": 1,
+    "name": {
+      "local": "León",
+      "en": "Leon",
+      "slug": "leon-ni35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.809",
+    "lon": "-86.368"
+  },
+  "metadata": {},
+  "source": {}
+}

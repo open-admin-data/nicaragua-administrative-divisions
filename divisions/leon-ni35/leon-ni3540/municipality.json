@@ -1,0 +1,45 @@
+{
+  "id": "NI3540",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "León",
+    "en": "Leon",
+    "slug": "leon-ni3540"
+  },
+  "code": {
+    "id": "NI3540",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI35",
+    "level": 1,
+    "name": {
+      "local": "León",
+      "en": "Leon",
+      "slug": "leon-ni35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.36",
+    "lon": "-86.89"
+  },
+  "metadata": {},
+  "source": {}
+}

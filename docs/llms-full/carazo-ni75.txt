@@ -1,0 +1,49 @@
+# Carazo — Nicaragua Administrative Divisions
+
+> 8 municipalitys
+> Code: NI75
+> Coordinates: 11.736, -86.27
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Diriamba
+
+Code: NI7520, Coordinates: 11.766, -86.352
+
+
+### Dolores
+
+Code: NI7515, Coordinates: 11.855, -86.217
+
+
+### El Rosario
+
+Code: NI7525, Coordinates: 11.836, -86.146
+
+
+### Jinotepe
+
+Code: NI7510, Coordinates: 11.726, -86.242
+
+
+### La Conquista
+
+Code: NI7540, Coordinates: 11.715, -86.19
+
+
+### La Paz de Carazo
+
+Code: NI7530, Coordinates: 11.819, -86.116
+
+
+### San Marcos
+
+Code: NI7505, Coordinates: 11.883, -86.308
+
+
+### Santa Teresa
+
+Code: NI7535, Coordinates: 11.673, -86.15
+
+

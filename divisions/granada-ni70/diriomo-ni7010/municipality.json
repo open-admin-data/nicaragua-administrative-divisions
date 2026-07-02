@@ -1,0 +1,45 @@
+{
+  "id": "NI7010",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Diriomo",
+    "en": "Diriomo",
+    "slug": "diriomo-ni7010"
+  },
+  "code": {
+    "id": "NI7010",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI70",
+    "level": 1,
+    "name": {
+      "local": "Granada",
+      "en": "Granada",
+      "slug": "granada-ni70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI70",
+      "level": 1,
+      "name": {
+        "local": "Granada",
+        "en": "Granada",
+        "slug": "granada-ni70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.847",
+    "lon": "-86.044"
+  },
+  "metadata": {},
+  "source": {}
+}

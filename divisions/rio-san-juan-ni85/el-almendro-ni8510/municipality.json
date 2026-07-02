@@ -1,0 +1,45 @@
+{
+  "id": "NI8510",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Almendro",
+    "en": "El Almendro",
+    "slug": "el-almendro-ni8510"
+  },
+  "code": {
+    "id": "NI8510",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI85",
+    "level": 1,
+    "name": {
+      "local": "Río San Juan",
+      "en": "Rio San Juan",
+      "slug": "rio-san-juan-ni85"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI85",
+      "level": 1,
+      "name": {
+        "local": "Río San Juan",
+        "en": "Rio San Juan",
+        "slug": "rio-san-juan-ni85"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.714",
+    "lon": "-84.694"
+  },
+  "metadata": {},
+  "source": {}
+}

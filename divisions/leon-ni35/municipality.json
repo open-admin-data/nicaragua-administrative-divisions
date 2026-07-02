@@ -1,0 +1,452 @@
+[
+  {
+    "id": "NI3505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Achuapa",
+      "en": "Achuapa",
+      "slug": "achuapa-ni3505"
+    },
+    "code": {
+      "id": "NI3505",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.045",
+      "lon": "-86.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Jicaral",
+      "en": "El Jicaral",
+      "slug": "el-jicaral-ni3520"
+    },
+    "code": {
+      "id": "NI3520",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.625",
+      "lon": "-86.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Sauce",
+      "en": "El Sauce",
+      "slug": "el-sauce-ni3510"
+    },
+    "code": {
+      "id": "NI3510",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.885",
+      "lon": "-86.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3545",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Paz Centro",
+      "en": "La Paz Centro",
+      "slug": "la-paz-centro-ni3545"
+    },
+    "code": {
+      "id": "NI3545",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.388",
+      "lon": "-86.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3525",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Larreynaga",
+      "en": "Larreynaga",
+      "slug": "larreynaga-ni3525"
+    },
+    "code": {
+      "id": "NI3525",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.646",
+      "lon": "-86.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3540",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "León",
+      "en": "Leon",
+      "slug": "leon-ni3540"
+    },
+    "code": {
+      "id": "NI3540",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.36",
+      "lon": "-86.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3550",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nagarote",
+      "en": "Nagarote",
+      "slug": "nagarote-ni3550"
+    },
+    "code": {
+      "id": "NI3550",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.154",
+      "lon": "-86.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3535",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Quezalguaque",
+      "en": "Quezalguaque",
+      "slug": "quezalguaque-ni3535"
+    },
+    "code": {
+      "id": "NI3535",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.55",
+      "lon": "-86.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3515",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Rosa del Peñón",
+      "en": "Santa Rosa del Penon",
+      "slug": "santa-rosa-del-penon-ni3515"
+    },
+    "code": {
+      "id": "NI3515",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.809",
+      "lon": "-86.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Telica",
+      "en": "Telica",
+      "slug": "telica-ni3530"
+    },
+    "code": {
+      "id": "NI3530",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.611",
+      "lon": "-86.806"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

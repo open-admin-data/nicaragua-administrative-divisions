@@ -1,0 +1,45 @@
+{
+  "id": "NI3045",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Chinandega",
+    "en": "Chinandega",
+    "slug": "chinandega-ni3045"
+  },
+  "code": {
+    "id": "NI3045",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI30",
+    "level": 1,
+    "name": {
+      "local": "Chinandega",
+      "en": "Chinandega",
+      "slug": "chinandega-ni30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.697",
+    "lon": "-86.979"
+  },
+  "metadata": {},
+  "source": {}
+}

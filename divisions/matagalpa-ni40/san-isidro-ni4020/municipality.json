@@ -1,0 +1,45 @@
+{
+  "id": "NI4020",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Isidro",
+    "en": "San Isidro",
+    "slug": "san-isidro-ni4020"
+  },
+  "code": {
+    "id": "NI4020",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI40",
+    "level": 1,
+    "name": {
+      "local": "Matagalpa",
+      "en": "Matagalpa",
+      "slug": "matagalpa-ni40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.867",
+    "lon": "-86.218"
+  },
+  "metadata": {},
+  "source": {}
+}

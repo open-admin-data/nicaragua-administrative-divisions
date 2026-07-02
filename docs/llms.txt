@@ -1,0 +1,84 @@
+# Nicaragua Administrative Divisions
+
+> Open dataset of Nicaragua's administrative hierarchy:
+> 17 departments, 153 municipalitys.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total departments: 17
+- Total municipalitys: 153
+- Coordinates: included (all levels)
+- Last updated: 2026-07-02
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All departments (JSON)](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/data/all-department.json)
+- [All municipalitys (JSON)](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/data/all-municipality.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/data/schema.json)
+
+## Browse by Department
+
+- [Boaco](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/boaco-ni50/) — 6 municipalitys
+- [Carazo](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/carazo-ni75/) — 8 municipalitys
+- [Chinandega](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/chinandega-ni30/) — 13 municipalitys
+- [Chontales](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/chontales-ni65/) — 10 municipalitys
+- [Esteli](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/esteli-ni25/) — 6 municipalitys
+- [Granada](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/granada-ni70/) — 4 municipalitys
+- [Jinotega](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/jinotega-ni10/) — 8 municipalitys
+- [Leon](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/leon-ni35/) — 10 municipalitys
+- [Madriz](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/madriz-ni20/) — 9 municipalitys
+- [Managua](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/managua-ni55/) — 9 municipalitys
+- [Masaya](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/masaya-ni60/) — 9 municipalitys
+- [Matagalpa](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/matagalpa-ni40/) — 13 municipalitys
+- [Nueva Segovia](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/nueva-segovia-ni05/) — 12 municipalitys
+- [Region Autonoma Costa Caribe Norte](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/region-autonoma-costa-caribe-norte-ni91/) — 8 municipalitys
+- [Region Autonoma de la Costa Caribe Sur](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/region-autonoma-de-la-costa-caribe-sur-ni93/) — 12 municipalitys
+- [Rio San Juan](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/rio-san-juan-ni85/) — 6 municipalitys
+- [Rivas](https://github.com/open-admin-data/nicaragua-administrative-divisions/tree/main/divisions/rivas-ni80/) — 10 municipalitys
+
+## Per-Department Full Data
+
+- [Boaco](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/boaco-ni50.txt)
+- [Carazo](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/carazo-ni75.txt)
+- [Chinandega](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/chinandega-ni30.txt)
+- [Chontales](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/chontales-ni65.txt)
+- [Esteli](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/esteli-ni25.txt)
+- [Granada](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/granada-ni70.txt)
+- [Jinotega](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/jinotega-ni10.txt)
+- [Leon](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/leon-ni35.txt)
+- [Madriz](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/madriz-ni20.txt)
+- [Managua](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/managua-ni55.txt)
+- [Masaya](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/masaya-ni60.txt)
+- [Matagalpa](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/matagalpa-ni40.txt)
+- [Nueva Segovia](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/nueva-segovia-ni05.txt)
+- [Region Autonoma Costa Caribe Norte](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/region-autonoma-costa-caribe-norte-ni91.txt)
+- [Region Autonoma de la Costa Caribe Sur](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/region-autonoma-de-la-costa-caribe-sur-ni93.txt)
+- [Rio San Juan](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/rio-san-juan-ni85.txt)
+- [Rivas](https://raw.githubusercontent.com/open-admin-data/nicaragua-administrative-divisions/main/docs/llms-full/rivas-ni80.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (department), 2 (municipality)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Nicaragua Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/nicaragua-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

@@ -1,0 +1,69 @@
+# Region Autonoma de la Costa Caribe Sur — Nicaragua Administrative Divisions
+
+> 12 municipalitys
+> Code: NI93
+> Coordinates: 12.174, -84.306
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Bluefields
+
+Code: NI9340, Coordinates: 11.6, -83.855
+
+
+### Corn Island
+
+Code: NI9335, Coordinates: 12.162, -83.054
+
+
+### Desembocadura de Río Grande (Desembocadura de Rio Grande)
+
+Code: NI9312, Coordinates: 13.031, -83.78
+
+
+### El Ayote
+
+Code: NI9350, Coordinates: 12.535, -84.781
+
+
+### El Rama
+
+Code: NI9320, Coordinates: 12.193, -84.231
+
+
+### El Tortuguero
+
+Code: NI9316, Coordinates: 12.706, -84.341
+
+
+### Kukrahill
+
+Code: NI9330, Coordinates: 12.313, -83.91
+
+
+### La Cruz de Río Grande (La Cruz de Rio Grande)
+
+Code: NI9310, Coordinates: 13.025, -84.351
+
+
+### Laguna de Perlas
+
+Code: NI9315, Coordinates: 12.554, -83.852
+
+
+### Muelle de Los Bueyes
+
+Code: NI9325, Coordinates: 12.145, -84.562
+
+
+### Nueva Guinea
+
+Code: NI9345, Coordinates: 11.697, -84.32
+
+
+### Paiwas
+
+Code: NI9305, Coordinates: 12.903, -84.938
+
+

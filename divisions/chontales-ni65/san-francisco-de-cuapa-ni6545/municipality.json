@@ -1,0 +1,45 @@
+{
+  "id": "NI6545",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Francisco de Cuapa",
+    "en": "San Francisco de Cuapa",
+    "slug": "san-francisco-de-cuapa-ni6545"
+  },
+  "code": {
+    "id": "NI6545",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI65",
+    "level": 1,
+    "name": {
+      "local": "Chontales",
+      "en": "Chontales",
+      "slug": "chontales-ni65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.271",
+    "lon": "-85.36"
+  },
+  "metadata": {},
+  "source": {}
+}

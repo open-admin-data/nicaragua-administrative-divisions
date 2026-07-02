@@ -1,0 +1,45 @@
+{
+  "id": "NI1012",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San José de Bocay",
+    "en": "San Jose de Bocay",
+    "slug": "san-jose-de-bocay-ni1012"
+  },
+  "code": {
+    "id": "NI1012",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI10",
+    "level": 1,
+    "name": {
+      "local": "Jinotega",
+      "en": "Jinotega",
+      "slug": "jinotega-ni10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.04",
+    "lon": "-85.084"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,39 @@
+# Boaco — Nicaragua Administrative Divisions
+
+> 6 municipalitys
+> Code: NI50
+> Coordinates: 12.432, -85.576
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Boaco
+
+Code: NI5010, Coordinates: 12.557, -85.479
+
+
+### Camoapa
+
+Code: NI5015, Coordinates: 12.556, -85.156
+
+
+### San José de Los Remates (San Jose de Los Remates)
+
+Code: NI5005, Coordinates: 12.595, -85.78
+
+
+### San Lorenzo
+
+Code: NI5030, Coordinates: 12.246, -85.727
+
+
+### Santa Lucía (Santa Lucia)
+
+Code: NI5020, Coordinates: 12.514, -85.72
+
+
+### Teustepe
+
+Code: NI5025, Coordinates: 12.417, -85.813
+
+

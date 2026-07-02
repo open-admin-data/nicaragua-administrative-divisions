@@ -1,0 +1,33 @@
+{
+  "id": "NI05",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Nueva Segovia",
+    "en": "Nueva Segovia",
+    "slug": "nueva-segovia-ni05"
+  },
+  "code": {
+    "id": "NI05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.772",
+    "lon": "-86.059"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/nueva-segovia-ni05/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}

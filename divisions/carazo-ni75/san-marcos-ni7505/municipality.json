@@ -1,0 +1,45 @@
+{
+  "id": "NI7505",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Marcos",
+    "en": "San Marcos",
+    "slug": "san-marcos-ni7505"
+  },
+  "code": {
+    "id": "NI7505",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI75",
+    "level": 1,
+    "name": {
+      "local": "Carazo",
+      "en": "Carazo",
+      "slug": "carazo-ni75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.883",
+    "lon": "-86.308"
+  },
+  "metadata": {},
+  "source": {}
+}

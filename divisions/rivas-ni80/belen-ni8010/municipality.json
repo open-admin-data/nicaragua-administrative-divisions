@@ -1,0 +1,45 @@
+{
+  "id": "NI8010",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Belén",
+    "en": "Belen",
+    "slug": "belen-ni8010"
+  },
+  "code": {
+    "id": "NI8010",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI80",
+    "level": 1,
+    "name": {
+      "local": "Rivas",
+      "en": "Rivas",
+      "slug": "rivas-ni80"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.548",
+    "lon": "-85.963"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "NI35",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "León",
+    "en": "Leon",
+    "slug": "leon-ni35"
+  },
+  "code": {
+    "id": "NI35",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.558",
+    "lon": "-86.647"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/leon-ni35/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "NI93",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Región Autónoma de la Costa Caribe Sur",
+    "en": "Region Autonoma de la Costa Caribe Sur",
+    "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+  },
+  "code": {
+    "id": "NI93",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.174",
+    "lon": "-84.306"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/region-autonoma-de-la-costa-caribe-sur-ni93/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "NI2035",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Lucas",
+    "en": "San Lucas",
+    "slug": "san-lucas-ni2035"
+  },
+  "code": {
+    "id": "NI2035",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI20",
+    "level": 1,
+    "name": {
+      "local": "Madriz",
+      "en": "Madriz",
+      "slug": "madriz-ni20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.397",
+    "lon": "-86.655"
+  },
+  "metadata": {},
+  "source": {}
+}

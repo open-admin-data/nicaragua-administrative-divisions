@@ -1,0 +1,45 @@
+{
+  "id": "NI7525",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Rosario",
+    "en": "El Rosario",
+    "slug": "el-rosario-ni7525"
+  },
+  "code": {
+    "id": "NI7525",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI75",
+    "level": 1,
+    "name": {
+      "local": "Carazo",
+      "en": "Carazo",
+      "slug": "carazo-ni75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.836",
+    "lon": "-86.146"
+  },
+  "metadata": {},
+  "source": {}
+}

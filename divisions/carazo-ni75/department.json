@@ -1,0 +1,33 @@
+{
+  "id": "NI75",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Carazo",
+    "en": "Carazo",
+    "slug": "carazo-ni75"
+  },
+  "code": {
+    "id": "NI75",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.736",
+    "lon": "-86.27"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/carazo-ni75/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}

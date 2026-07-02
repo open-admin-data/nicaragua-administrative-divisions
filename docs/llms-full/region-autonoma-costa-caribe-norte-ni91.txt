@@ -1,0 +1,49 @@
+# Region Autonoma Costa Caribe Norte — Nicaragua Administrative Divisions
+
+> 8 municipalitys
+> Code: NI91
+> Coordinates: 14.025, -84.133
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Bonanza
+
+Code: NI9120, Coordinates: 14.041, -84.629
+
+
+### Mulukukú (Mulukuku)
+
+Code: NI9105, Coordinates: 13.266, -84.95
+
+
+### Prinzapolka
+
+Code: NI9135, Coordinates: 13.528, -84.138
+
+
+### Puerto Cabezas
+
+Code: NI9110, Coordinates: 14.166, -83.681
+
+
+### Rosita
+
+Code: NI9115, Coordinates: 13.942, -84.287
+
+
+### Siuna
+
+Code: NI9106, Coordinates: 13.641, -84.943
+
+
+### Waslala
+
+Code: NI9125, Coordinates: 13.376, -85.337
+
+
+### Waspam
+
+Code: NI9107, Coordinates: 14.577, -84.351
+
+

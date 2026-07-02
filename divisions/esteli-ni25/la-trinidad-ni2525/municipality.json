@@ -1,0 +1,45 @@
+{
+  "id": "NI2525",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Trinidad",
+    "en": "La Trinidad",
+    "slug": "la-trinidad-ni2525"
+  },
+  "code": {
+    "id": "NI2525",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI25",
+    "level": 1,
+    "name": {
+      "local": "Estelí",
+      "en": "Esteli",
+      "slug": "esteli-ni25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.011",
+    "lon": "-86.204"
+  },
+  "metadata": {},
+  "source": {}
+}

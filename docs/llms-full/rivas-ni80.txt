@@ -1,0 +1,60 @@
+# Rivas — Nicaragua Administrative Divisions
+
+> 10 municipalitys
+> Code: NI80
+> Coordinates: 11.372, -85.882
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Altagracia
+
+Code: NI8030, Coordinates: 11.498, -85.597
+
+
+### Belén (Belen)
+
+Code: NI8010, Coordinates: 11.548, -85.963
+
+
+### Buenos Aires
+
+Code: NI8020, Coordinates: 11.58, -85.848
+
+
+### Cárdenas (Cardenas
+)
+
+Code: NI8050, Coordinates: 11.154, -85.424
+
+
+### Moyogalpa
+
+Code: NI8025, Coordinates: 11.532, -85.676
+
+
+### Potosí (Potosi)
+
+Code: NI8015, Coordinates: 11.555, -85.871
+
+
+### Rivas
+
+Code: NI8040, Coordinates: 11.343, -85.754
+
+
+### San Jorge
+
+Code: NI8035, Coordinates: 11.422, -85.789
+
+
+### San Juan del Sur
+
+Code: NI8045, Coordinates: 11.215, -85.77
+
+
+### Tola
+
+Code: NI8005, Coordinates: 11.443, -85.991
+
+

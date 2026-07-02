@@ -1,0 +1,29 @@
+# Granada — Nicaragua Administrative Divisions
+
+> 4 municipalitys
+> Code: NI70
+> Coordinates: 11.909, -85.957
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Diriá (Diria)
+
+Code: NI7005, Coordinates: 11.861, -86.075
+
+
+### Diriomo
+
+Code: NI7010, Coordinates: 11.847, -86.044
+
+
+### Granada
+
+Code: NI7015, Coordinates: 11.739, -85.834
+
+
+### Nandaime
+
+Code: NI7020, Coordinates: 11.713, -86.021
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "NI8030",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Altagracia",
+    "en": "Altagracia",
+    "slug": "altagracia-ni8030"
+  },
+  "code": {
+    "id": "NI8030",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI80",
+    "level": 1,
+    "name": {
+      "local": "Rivas",
+      "en": "Rivas",
+      "slug": "rivas-ni80"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.498",
+    "lon": "-85.597"
+  },
+  "metadata": {},
+  "source": {}
+}

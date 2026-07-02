@@ -1,0 +1,45 @@
+{
+  "id": "NI4065",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ciudad Darío",
+    "en": "Ciudad Dario",
+    "slug": "ciudad-dario-ni4065"
+  },
+  "code": {
+    "id": "NI4065",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI40",
+    "level": 1,
+    "name": {
+      "local": "Matagalpa",
+      "en": "Matagalpa",
+      "slug": "matagalpa-ni40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.679",
+    "lon": "-86.164"
+  },
+  "metadata": {},
+  "source": {}
+}

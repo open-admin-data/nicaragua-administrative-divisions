@@ -1,0 +1,54 @@
+# Madriz — Nicaragua Administrative Divisions
+
+> 9 municipalitys
+> Code: NI20
+> Coordinates: 13.427, -86.403
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Las Sabanas
+
+Code: NI2040, Coordinates: 13.341, -86.65
+
+
+### Palacagüina (Palacaguina)
+
+Code: NI2025, Coordinates: 13.458, -86.391
+
+
+### San José de Cusmapa (San Jose de Cusmapa)
+
+Code: NI2045, Coordinates: 13.259, -86.685
+
+
+### San Juan del Río Coco (San Juan del Rio Coco)
+
+Code: NI2020, Coordinates: 13.53, -86.142
+
+
+### San Lucas
+
+Code: NI2035, Coordinates: 13.397, -86.655
+
+
+### Somoto
+
+Code: NI2005, Coordinates: 13.544, -86.65
+
+
+### Telpaneca
+
+Code: NI2015, Coordinates: 13.508, -86.271
+
+
+### Totogalpa
+
+Code: NI2010, Coordinates: 13.542, -86.46
+
+
+### Yalagüina (Yalaguina)
+
+Code: NI2030, Coordinates: 13.473, -86.49
+
+

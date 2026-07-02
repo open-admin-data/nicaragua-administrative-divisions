@@ -1,0 +1,272 @@
+[
+  {
+    "id": "NI5010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Boaco",
+      "en": "Boaco",
+      "slug": "boaco-ni5010"
+    },
+    "code": {
+      "id": "NI5010",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI50",
+        "level": 1,
+        "name": {
+          "local": "Boaco",
+          "en": "Boaco",
+          "slug": "boaco-ni50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.557",
+      "lon": "-85.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Camoapa",
+      "en": "Camoapa",
+      "slug": "camoapa-ni5015"
+    },
+    "code": {
+      "id": "NI5015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI50",
+        "level": 1,
+        "name": {
+          "local": "Boaco",
+          "en": "Boaco",
+          "slug": "boaco-ni50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.556",
+      "lon": "-85.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José de Los Remates",
+      "en": "San Jose de Los Remates",
+      "slug": "san-jose-de-los-remates-ni5005"
+    },
+    "code": {
+      "id": "NI5005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI50",
+        "level": 1,
+        "name": {
+          "local": "Boaco",
+          "en": "Boaco",
+          "slug": "boaco-ni50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.595",
+      "lon": "-85.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Lorenzo",
+      "en": "San Lorenzo",
+      "slug": "san-lorenzo-ni5030"
+    },
+    "code": {
+      "id": "NI5030",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI50",
+        "level": 1,
+        "name": {
+          "local": "Boaco",
+          "en": "Boaco",
+          "slug": "boaco-ni50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.246",
+      "lon": "-85.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Lucía",
+      "en": "Santa Lucia",
+      "slug": "santa-lucia-ni5020"
+    },
+    "code": {
+      "id": "NI5020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI50",
+        "level": 1,
+        "name": {
+          "local": "Boaco",
+          "en": "Boaco",
+          "slug": "boaco-ni50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.514",
+      "lon": "-85.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Teustepe",
+      "en": "Teustepe",
+      "slug": "teustepe-ni5025"
+    },
+    "code": {
+      "id": "NI5025",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI50",
+        "level": 1,
+        "name": {
+          "local": "Boaco",
+          "en": "Boaco",
+          "slug": "boaco-ni50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.417",
+      "lon": "-85.813"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

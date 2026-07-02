@@ -1,0 +1,45 @@
+{
+  "id": "NI9305",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Paiwas",
+    "en": "Paiwas",
+    "slug": "paiwas-ni9305"
+  },
+  "code": {
+    "id": "NI9305",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI93",
+    "level": 1,
+    "name": {
+      "local": "Región Autónoma de la Costa Caribe Sur",
+      "en": "Region Autonoma de la Costa Caribe Sur",
+      "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.903",
+    "lon": "-84.938"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "NI6540",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Villa Sandino",
+    "en": "Villa Sandino",
+    "slug": "villa-sandino-ni6540"
+  },
+  "code": {
+    "id": "NI6540",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI65",
+    "level": 1,
+    "name": {
+      "local": "Chontales",
+      "en": "Chontales",
+      "slug": "chontales-ni65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.05",
+    "lon": "-84.879"
+  },
+  "metadata": {},
+  "source": {}
+}

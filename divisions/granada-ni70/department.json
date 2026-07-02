@@ -1,0 +1,33 @@
+{
+  "id": "NI70",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Granada",
+    "en": "Granada",
+    "slug": "granada-ni70"
+  },
+  "code": {
+    "id": "NI70",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.909",
+    "lon": "-85.957"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/granada-ni70/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "NI5525",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Managua",
+    "en": "Managua",
+    "slug": "managua-ni5525"
+  },
+  "code": {
+    "id": "NI5525",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI55",
+    "level": 1,
+    "name": {
+      "local": "Managua",
+      "en": "Managua",
+      "slug": "managua-ni55"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.098",
+    "lon": "-86.27"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "NI3065",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Posoltega",
+    "en": "Posoltega",
+    "slug": "posoltega-ni3065"
+  },
+  "code": {
+    "id": "NI3065",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI30",
+    "level": 1,
+    "name": {
+      "local": "Chinandega",
+      "en": "Chinandega",
+      "slug": "chinandega-ni30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.591",
+    "lon": "-86.957"
+  },
+  "metadata": {},
+  "source": {}
+}

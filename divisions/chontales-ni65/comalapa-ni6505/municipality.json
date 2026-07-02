@@ -1,0 +1,45 @@
+{
+  "id": "NI6505",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Comalapa",
+    "en": "Comalapa",
+    "slug": "comalapa-ni6505"
+  },
+  "code": {
+    "id": "NI6505",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI65",
+    "level": 1,
+    "name": {
+      "local": "Chontales",
+      "en": "Chontales",
+      "slug": "chontales-ni65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.187",
+    "lon": "-85.554"
+  },
+  "metadata": {},
+  "source": {}
+}

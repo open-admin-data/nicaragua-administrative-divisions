@@ -1,0 +1,45 @@
+{
+  "id": "NI9110",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Cabezas",
+    "en": "Puerto Cabezas",
+    "slug": "puerto-cabezas-ni9110"
+  },
+  "code": {
+    "id": "NI9110",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI91",
+    "level": 1,
+    "name": {
+      "local": "Región Autónoma Costa Caribe Norte",
+      "en": "Region Autonoma Costa Caribe Norte",
+      "slug": "region-autonoma-costa-caribe-norte-ni91"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.166",
+    "lon": "-83.681"
+  },
+  "metadata": {},
+  "source": {}
+}

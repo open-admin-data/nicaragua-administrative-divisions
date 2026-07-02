@@ -1,0 +1,45 @@
+{
+  "id": "NI1030",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Concordia",
+    "en": "La Concordia",
+    "slug": "la-concordia-ni1030"
+  },
+  "code": {
+    "id": "NI1030",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI10",
+    "level": 1,
+    "name": {
+      "local": "Jinotega",
+      "en": "Jinotega",
+      "slug": "jinotega-ni10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.195",
+    "lon": "-86.192"
+  },
+  "metadata": {},
+  "source": {}
+}

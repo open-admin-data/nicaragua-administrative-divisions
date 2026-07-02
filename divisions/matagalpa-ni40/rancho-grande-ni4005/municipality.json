@@ -1,0 +1,45 @@
+{
+  "id": "NI4005",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Rancho Grande",
+    "en": "Rancho Grande",
+    "slug": "rancho-grande-ni4005"
+  },
+  "code": {
+    "id": "NI4005",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI40",
+    "level": 1,
+    "name": {
+      "local": "Matagalpa",
+      "en": "Matagalpa",
+      "slug": "matagalpa-ni40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.213",
+    "lon": "-85.495"
+  },
+  "metadata": {},
+  "source": {}
+}

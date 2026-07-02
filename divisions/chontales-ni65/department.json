@@ -1,0 +1,33 @@
+{
+  "id": "NI65",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Chontales",
+    "en": "Chontales",
+    "slug": "chontales-ni65"
+  },
+  "code": {
+    "id": "NI65",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.136",
+    "lon": "-85.199"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/chontales-ni65/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}

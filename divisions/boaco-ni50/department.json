@@ -1,0 +1,33 @@
+{
+  "id": "NI50",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Boaco",
+    "en": "Boaco",
+    "slug": "boaco-ni50"
+  },
+  "code": {
+    "id": "NI50",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.432",
+    "lon": "-85.576"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/boaco-ni50/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}

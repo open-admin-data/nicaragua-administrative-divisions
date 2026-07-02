@@ -1,0 +1,33 @@
+{
+  "id": "NI91",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Región Autónoma Costa Caribe Norte",
+    "en": "Region Autonoma Costa Caribe Norte",
+    "slug": "region-autonoma-costa-caribe-norte-ni91"
+  },
+  "code": {
+    "id": "NI91",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.025",
+    "lon": "-84.133"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/region-autonoma-costa-caribe-norte-ni91/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}

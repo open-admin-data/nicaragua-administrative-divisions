@@ -1,0 +1,45 @@
+{
+  "id": "NI3040",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Villanueva",
+    "en": "Villanueva",
+    "slug": "villanueva-ni3040"
+  },
+  "code": {
+    "id": "NI3040",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI30",
+    "level": 1,
+    "name": {
+      "local": "Chinandega",
+      "en": "Chinandega",
+      "slug": "chinandega-ni30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.947",
+    "lon": "-86.791"
+  },
+  "metadata": {},
+  "source": {}
+}

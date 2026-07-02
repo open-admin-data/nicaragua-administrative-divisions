@@ -1,0 +1,45 @@
+{
+  "id": "NI2005",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Somoto",
+    "en": "Somoto",
+    "slug": "somoto-ni2005"
+  },
+  "code": {
+    "id": "NI2005",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI20",
+    "level": 1,
+    "name": {
+      "local": "Madriz",
+      "en": "Madriz",
+      "slug": "madriz-ni20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.544",
+    "lon": "-86.65"
+  },
+  "metadata": {},
+  "source": {}
+}

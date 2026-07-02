@@ -1,0 +1,45 @@
+{
+  "id": "NI9135",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Prinzapolka",
+    "en": "Prinzapolka",
+    "slug": "prinzapolka-ni9135"
+  },
+  "code": {
+    "id": "NI9135",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI91",
+    "level": 1,
+    "name": {
+      "local": "Región Autónoma Costa Caribe Norte",
+      "en": "Region Autonoma Costa Caribe Norte",
+      "slug": "region-autonoma-costa-caribe-norte-ni91"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.528",
+    "lon": "-84.138"
+  },
+  "metadata": {},
+  "source": {}
+}

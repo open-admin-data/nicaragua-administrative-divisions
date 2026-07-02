@@ -1,0 +1,45 @@
+{
+  "id": "NI6005",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Nindirí",
+    "en": "Nindiri",
+    "slug": "nindiri-ni6005"
+  },
+  "code": {
+    "id": "NI6005",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI60",
+    "level": 1,
+    "name": {
+      "local": "Masaya",
+      "en": "Masaya",
+      "slug": "masaya-ni60"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI60",
+      "level": 1,
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.054",
+    "lon": "-86.152"
+  },
+  "metadata": {},
+  "source": {}
+}

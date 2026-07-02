@@ -1,0 +1,45 @@
+{
+  "id": "NI8530",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Juan de Nicaragua",
+    "en": "San Juan de Nicaragua",
+    "slug": "san-juan-de-nicaragua-ni8530"
+  },
+  "code": {
+    "id": "NI8530",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI85",
+    "level": 1,
+    "name": {
+      "local": "Río San Juan",
+      "en": "Rio San Juan",
+      "slug": "rio-san-juan-ni85"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI85",
+      "level": 1,
+      "name": {
+        "local": "Río San Juan",
+        "en": "Rio San Juan",
+        "slug": "rio-san-juan-ni85"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.921",
+    "lon": "-83.909"
+  },
+  "metadata": {},
+  "source": {}
+}

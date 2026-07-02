@@ -1,0 +1,45 @@
+{
+  "id": "NI1010",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Cuá",
+    "en": "El Cua",
+    "slug": "el-cua-ni1010"
+  },
+  "code": {
+    "id": "NI1010",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI10",
+    "level": 1,
+    "name": {
+      "local": "Jinotega",
+      "en": "Jinotega",
+      "slug": "jinotega-ni10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.416",
+    "lon": "-85.641"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "NI1025",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Sebastián de Yalí",
+    "en": "San Sebastian de Yalí",
+    "slug": "san-sebastian-de-yali-ni1025"
+  },
+  "code": {
+    "id": "NI1025",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI10",
+    "level": 1,
+    "name": {
+      "local": "Jinotega",
+      "en": "Jinotega",
+      "slug": "jinotega-ni10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.376",
+    "lon": "-86.129"
+  },
+  "metadata": {},
+  "source": {}
+}

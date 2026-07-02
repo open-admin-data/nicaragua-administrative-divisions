@@ -1,0 +1,45 @@
+{
+  "id": "NI3510",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Sauce",
+    "en": "El Sauce",
+    "slug": "el-sauce-ni3510"
+  },
+  "code": {
+    "id": "NI3510",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI35",
+    "level": 1,
+    "name": {
+      "local": "León",
+      "en": "Leon",
+      "slug": "leon-ni35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.885",
+    "lon": "-86.555"
+  },
+  "metadata": {},
+  "source": {}
+}

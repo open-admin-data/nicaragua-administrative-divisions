@@ -1,0 +1,45 @@
+{
+  "id": "NI9350",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Ayote",
+    "en": "El Ayote",
+    "slug": "el-ayote-ni9350"
+  },
+  "code": {
+    "id": "NI9350",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI93",
+    "level": 1,
+    "name": {
+      "local": "Región Autónoma de la Costa Caribe Sur",
+      "en": "Region Autonoma de la Costa Caribe Sur",
+      "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.535",
+    "lon": "-84.781"
+  },
+  "metadata": {},
+  "source": {}
+}

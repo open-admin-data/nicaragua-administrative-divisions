@@ -1,0 +1,39 @@
+# Esteli — Nicaragua Administrative Divisions
+
+> 6 municipalitys
+> Code: NI25
+> Coordinates: 13.146, -86.471
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Condega
+
+Code: NI2510, Coordinates: 13.341, -86.351
+
+
+### Estelí (Esteli)
+
+Code: NI2515, Coordinates: 13.138, -86.339
+
+
+### La Trinidad
+
+Code: NI2525, Coordinates: 13.011, -86.204
+
+
+### Pueblo Nuevo
+
+Code: NI2505, Coordinates: 13.351, -86.524
+
+
+### San Juan de Limay
+
+Code: NI2520, Coordinates: 13.199, -86.576
+
+
+### San Nicolás (San Nicolas)
+
+Code: NI2530, Coordinates: 12.927, -86.373
+
+

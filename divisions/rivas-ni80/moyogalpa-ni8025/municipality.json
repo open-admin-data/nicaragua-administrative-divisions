@@ -1,0 +1,45 @@
+{
+  "id": "NI8025",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Moyogalpa",
+    "en": "Moyogalpa",
+    "slug": "moyogalpa-ni8025"
+  },
+  "code": {
+    "id": "NI8025",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI80",
+    "level": 1,
+    "name": {
+      "local": "Rivas",
+      "en": "Rivas",
+      "slug": "rivas-ni80"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.532",
+    "lon": "-85.676"
+  },
+  "metadata": {},
+  "source": {}
+}

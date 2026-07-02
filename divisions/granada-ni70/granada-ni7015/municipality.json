@@ -1,0 +1,45 @@
+{
+  "id": "NI7015",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Granada",
+    "en": "Granada",
+    "slug": "granada-ni7015"
+  },
+  "code": {
+    "id": "NI7015",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI70",
+    "level": 1,
+    "name": {
+      "local": "Granada",
+      "en": "Granada",
+      "slug": "granada-ni70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI70",
+      "level": 1,
+      "name": {
+        "local": "Granada",
+        "en": "Granada",
+        "slug": "granada-ni70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.739",
+    "lon": "-85.834"
+  },
+  "metadata": {},
+  "source": {}
+}

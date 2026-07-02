@@ -1,0 +1,45 @@
+{
+  "id": "NI0545",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ocotal",
+    "en": "Ocotal",
+    "slug": "ocotal-ni0545"
+  },
+  "code": {
+    "id": "NI0545",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI05",
+    "level": 1,
+    "name": {
+      "local": "Nueva Segovia",
+      "en": "Nueva Segovia",
+      "slug": "nueva-segovia-ni05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.642",
+    "lon": "-86.496"
+  },
+  "metadata": {},
+  "source": {}
+}

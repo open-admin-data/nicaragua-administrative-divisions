@@ -1,0 +1,45 @@
+{
+  "id": "NI6530",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Pedro de Lóvago",
+    "en": "San Pedro de Lovago",
+    "slug": "san-pedro-de-lovago-ni6530"
+  },
+  "code": {
+    "id": "NI6530",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI65",
+    "level": 1,
+    "name": {
+      "local": "Chontales",
+      "en": "Chontales",
+      "slug": "chontales-ni65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.137",
+    "lon": "-85.155"
+  },
+  "metadata": {},
+  "source": {}
+}

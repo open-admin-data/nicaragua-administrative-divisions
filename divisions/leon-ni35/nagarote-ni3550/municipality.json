@@ -1,0 +1,45 @@
+{
+  "id": "NI3550",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Nagarote",
+    "en": "Nagarote",
+    "slug": "nagarote-ni3550"
+  },
+  "code": {
+    "id": "NI3550",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI35",
+    "level": 1,
+    "name": {
+      "local": "León",
+      "en": "Leon",
+      "slug": "leon-ni35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.154",
+    "lon": "-86.635"
+  },
+  "metadata": {},
+  "source": {}
+}

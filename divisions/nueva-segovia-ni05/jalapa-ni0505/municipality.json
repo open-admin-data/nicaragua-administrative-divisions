@@ -1,0 +1,45 @@
+{
+  "id": "NI0505",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Jalapa",
+    "en": "Jalapa",
+    "slug": "jalapa-ni0505"
+  },
+  "code": {
+    "id": "NI0505",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI05",
+    "level": 1,
+    "name": {
+      "local": "Nueva Segovia",
+      "en": "Nueva Segovia",
+      "slug": "nueva-segovia-ni05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.931",
+    "lon": "-86.068"
+  },
+  "metadata": {},
+  "source": {}
+}

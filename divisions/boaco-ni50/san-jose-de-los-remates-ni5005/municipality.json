@@ -1,0 +1,45 @@
+{
+  "id": "NI5005",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San José de Los Remates",
+    "en": "San Jose de Los Remates",
+    "slug": "san-jose-de-los-remates-ni5005"
+  },
+  "code": {
+    "id": "NI5005",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI50",
+    "level": 1,
+    "name": {
+      "local": "Boaco",
+      "en": "Boaco",
+      "slug": "boaco-ni50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.595",
+    "lon": "-85.78"
+  },
+  "metadata": {},
+  "source": {}
+}

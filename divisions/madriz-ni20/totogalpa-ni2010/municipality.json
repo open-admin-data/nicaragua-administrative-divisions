@@ -1,0 +1,45 @@
+{
+  "id": "NI2010",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Totogalpa",
+    "en": "Totogalpa",
+    "slug": "totogalpa-ni2010"
+  },
+  "code": {
+    "id": "NI2010",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI20",
+    "level": 1,
+    "name": {
+      "local": "Madriz",
+      "en": "Madriz",
+      "slug": "madriz-ni20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.542",
+    "lon": "-86.46"
+  },
+  "metadata": {},
+  "source": {}
+}

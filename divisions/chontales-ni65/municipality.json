@@ -1,0 +1,452 @@
+[
+  {
+    "id": "NI6535",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Acoyapa",
+      "en": "Acoyapa",
+      "slug": "acoyapa-ni6535"
+    },
+    "code": {
+      "id": "NI6535",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.835",
+      "lon": "-85.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Comalapa",
+      "en": "Comalapa",
+      "slug": "comalapa-ni6505"
+    },
+    "code": {
+      "id": "NI6505",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.187",
+      "lon": "-85.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6550",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Coral",
+      "en": "El Coral",
+      "slug": "el-coral-ni6550"
+    },
+    "code": {
+      "id": "NI6550",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.919",
+      "lon": "-84.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Juigalpa",
+      "en": "Juigalpa",
+      "slug": "juigalpa-ni6510"
+    },
+    "code": {
+      "id": "NI6510",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.047",
+      "lon": "-85.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6515",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Libertad",
+      "en": "La Libertad",
+      "slug": "la-libertad-ni6515"
+    },
+    "code": {
+      "id": "NI6515",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.378",
+      "lon": "-85.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6545",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Francisco de Cuapa",
+      "en": "San Francisco de Cuapa",
+      "slug": "san-francisco-de-cuapa-ni6545"
+    },
+    "code": {
+      "id": "NI6545",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.271",
+      "lon": "-85.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Pedro de Lóvago",
+      "en": "San Pedro de Lovago",
+      "slug": "san-pedro-de-lovago-ni6530"
+    },
+    "code": {
+      "id": "NI6530",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.137",
+      "lon": "-85.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santo Domingo",
+      "en": "Santo Domingo",
+      "slug": "santo-domingo-ni6520"
+    },
+    "code": {
+      "id": "NI6520",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.371",
+      "lon": "-84.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6525",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santo Tomás",
+      "en": "Santo Tomas",
+      "slug": "santo-tomas-ni6525"
+    },
+    "code": {
+      "id": "NI6525",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.118",
+      "lon": "-85.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6540",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villa Sandino",
+      "en": "Villa Sandino",
+      "slug": "villa-sandino-ni6540"
+    },
+    "code": {
+      "id": "NI6540",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.05",
+      "lon": "-84.879"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

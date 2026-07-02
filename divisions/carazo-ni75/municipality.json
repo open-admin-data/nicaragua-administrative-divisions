@@ -1,0 +1,362 @@
+[
+  {
+    "id": "NI7520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Diriamba",
+      "en": "Diriamba",
+      "slug": "diriamba-ni7520"
+    },
+    "code": {
+      "id": "NI7520",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.766",
+      "lon": "-86.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7515",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dolores",
+      "en": "Dolores",
+      "slug": "dolores-ni7515"
+    },
+    "code": {
+      "id": "NI7515",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.855",
+      "lon": "-86.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7525",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Rosario",
+      "en": "El Rosario",
+      "slug": "el-rosario-ni7525"
+    },
+    "code": {
+      "id": "NI7525",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.836",
+      "lon": "-86.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jinotepe",
+      "en": "Jinotepe",
+      "slug": "jinotepe-ni7510"
+    },
+    "code": {
+      "id": "NI7510",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.726",
+      "lon": "-86.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7540",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Conquista",
+      "en": "La Conquista",
+      "slug": "la-conquista-ni7540"
+    },
+    "code": {
+      "id": "NI7540",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.715",
+      "lon": "-86.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Paz de Carazo",
+      "en": "La Paz de Carazo",
+      "slug": "la-paz-de-carazo-ni7530"
+    },
+    "code": {
+      "id": "NI7530",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.819",
+      "lon": "-86.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Marcos",
+      "en": "San Marcos",
+      "slug": "san-marcos-ni7505"
+    },
+    "code": {
+      "id": "NI7505",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.883",
+      "lon": "-86.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7535",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Teresa",
+      "en": "Santa Teresa",
+      "slug": "santa-teresa-ni7535"
+    },
+    "code": {
+      "id": "NI7535",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.673",
+      "lon": "-86.15"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

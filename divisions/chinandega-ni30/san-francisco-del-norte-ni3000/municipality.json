@@ -1,0 +1,45 @@
+{
+  "id": "NI3000",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Francisco del Norte",
+    "en": "San Francisco del Norte",
+    "slug": "san-francisco-del-norte-ni3000"
+  },
+  "code": {
+    "id": "NI3000",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI30",
+    "level": 1,
+    "name": {
+      "local": "Chinandega",
+      "en": "Chinandega",
+      "slug": "chinandega-ni30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.217",
+    "lon": "-86.768"
+  },
+  "metadata": {},
+  "source": {}
+}

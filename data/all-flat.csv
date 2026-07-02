@@ -1,0 +1,19 @@
+# Data from Open Admin Data (https://openadmindata.org/ni/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/nicaragua-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.department,children_count.municipality,zip_codes,geo.lat,geo.lon,source_url
+NI05,1,Departamento,Department,Nueva Segovia,Nueva Segovia,nueva-segovia-ni05,NI05,,,,,,12,,13.772,-86.059,https://openadmindata.org/ni/departments/nueva-segovia-ni05/
+NI10,1,Departamento,Department,Jinotega,Jinotega,jinotega-ni10,NI10,,,,,,8,,13.804,-85.394,https://openadmindata.org/ni/departments/jinotega-ni10/
+NI20,1,Departamento,Department,Madriz,Madriz,madriz-ni20,NI20,,,,,,9,,13.427,-86.403,https://openadmindata.org/ni/departments/madriz-ni20/
+NI25,1,Departamento,Department,Estelí,Esteli,esteli-ni25,NI25,,,,,,6,,13.146,-86.471,https://openadmindata.org/ni/departments/esteli-ni25/
+NI30,1,Departamento,Department,Chinandega,Chinandega,chinandega-ni30,NI30,,,,,,13,,12.885,-86.924,https://openadmindata.org/ni/departments/chinandega-ni30/
+NI35,1,Departamento,Department,León,Leon,leon-ni35,NI35,,,,,,10,,12.558,-86.647,https://openadmindata.org/ni/departments/leon-ni35/
+NI40,1,Departamento,Department,Matagalpa,Matagalpa,matagalpa-ni40,NI40,,,,,,13,,12.94,-85.696,https://openadmindata.org/ni/departments/matagalpa-ni40/
+NI50,1,Departamento,Department,Boaco,Boaco,boaco-ni50,NI50,,,,,,6,,12.432,-85.576,https://openadmindata.org/ni/departments/boaco-ni50/
+NI55,1,Departamento,Department,Managua,Managua,managua-ni55,NI55,,,,,,9,,12.181,-86.03,https://openadmindata.org/ni/departments/managua-ni55/
+NI60,1,Departamento,Department,Masaya,Masaya,masaya-ni60,NI60,,,,,,9,,11.994,-86.088,https://openadmindata.org/ni/departments/masaya-ni60/
+NI65,1,Departamento,Department,Chontales,Chontales,chontales-ni65,NI65,,,,,,10,,12.136,-85.199,https://openadmindata.org/ni/departments/chontales-ni65/
+NI70,1,Departamento,Department,Granada,Granada,granada-ni70,NI70,,,,,,4,,11.909,-85.957,https://openadmindata.org/ni/departments/granada-ni70/
+NI75,1,Departamento,Department,Carazo,Carazo,carazo-ni75,NI75,,,,,,8,,11.736,-86.27,https://openadmindata.org/ni/departments/carazo-ni75/
+NI80,1,Departamento,Department,Rivas,Rivas,rivas-ni80,NI80,,,,,,10,,11.372,-85.882,https://openadmindata.org/ni/departments/rivas-ni80/
+NI85,1,Departamento,Department,Río San Juan,Rio San Juan,rio-san-juan-ni85,NI85,,,,,,6,,11.295,-84.586,https://openadmindata.org/ni/departments/rio-san-juan-ni85/
+NI91,1,Departamento,Department,Región Autónoma Costa Caribe Norte,Region Autonoma Costa Caribe Norte,region-autonoma-costa-caribe-norte-ni91,NI91,,,,,,8,,14.025,-84.133,https://openadmindata.org/ni/departments/region-autonoma-costa-caribe-norte-ni91/
+NI93,1,Departamento,Department,Región Autónoma de la Costa Caribe Sur,Region Autonoma de la Costa Caribe Sur,region-autonoma-de-la-costa-caribe-sur-ni93,NI93,,,,,,12,,12.174,-84.306,https://openadmindata.org/ni/departments/region-autonoma-de-la-costa-caribe-sur-ni93/

@@ -1,0 +1,45 @@
+{
+  "id": "NI3530",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Telica",
+    "en": "Telica",
+    "slug": "telica-ni3530"
+  },
+  "code": {
+    "id": "NI3530",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI35",
+    "level": 1,
+    "name": {
+      "local": "León",
+      "en": "Leon",
+      "slug": "leon-ni35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.611",
+    "lon": "-86.806"
+  },
+  "metadata": {},
+  "source": {}
+}

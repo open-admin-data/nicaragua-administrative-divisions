@@ -1,0 +1,45 @@
+{
+  "id": "NI9340",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Bluefields",
+    "en": "Bluefields",
+    "slug": "bluefields-ni9340"
+  },
+  "code": {
+    "id": "NI9340",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI93",
+    "level": 1,
+    "name": {
+      "local": "Región Autónoma de la Costa Caribe Sur",
+      "en": "Region Autonoma de la Costa Caribe Sur",
+      "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.6",
+    "lon": "-83.855"
+  },
+  "metadata": {},
+  "source": {}
+}

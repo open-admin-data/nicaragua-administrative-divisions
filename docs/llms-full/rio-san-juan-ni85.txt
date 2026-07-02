@@ -1,0 +1,39 @@
+# Rio San Juan — Nicaragua Administrative Divisions
+
+> 6 municipalitys
+> Code: NI85
+> Coordinates: 11.295, -84.586
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### El Almendro
+
+Code: NI8510, Coordinates: 11.714, -84.694
+
+
+### El Castillo
+
+Code: NI8525, Coordinates: 11.091, -84.32
+
+
+### Morrito
+
+Code: NI8505, Coordinates: 11.643, -84.963
+
+
+### San Carlos
+
+Code: NI8520, Coordinates: 11.178, -84.64
+
+
+### San Juan de Nicaragua
+
+Code: NI8530, Coordinates: 10.921, -83.909
+
+
+### San Miguelito
+
+Code: NI8515, Coordinates: 11.433, -84.696
+
+

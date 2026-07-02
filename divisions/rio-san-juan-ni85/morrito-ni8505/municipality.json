@@ -1,0 +1,45 @@
+{
+  "id": "NI8505",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Morrito",
+    "en": "Morrito",
+    "slug": "morrito-ni8505"
+  },
+  "code": {
+    "id": "NI8505",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI85",
+    "level": 1,
+    "name": {
+      "local": "Río San Juan",
+      "en": "Rio San Juan",
+      "slug": "rio-san-juan-ni85"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI85",
+      "level": 1,
+      "name": {
+        "local": "Río San Juan",
+        "en": "Rio San Juan",
+        "slug": "rio-san-juan-ni85"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.643",
+    "lon": "-84.963"
+  },
+  "metadata": {},
+  "source": {}
+}

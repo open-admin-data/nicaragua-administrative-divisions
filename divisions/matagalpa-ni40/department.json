@@ -1,0 +1,33 @@
+{
+  "id": "NI40",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Matagalpa",
+    "en": "Matagalpa",
+    "slug": "matagalpa-ni40"
+  },
+  "code": {
+    "id": "NI40",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.94",
+    "lon": "-85.696"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/matagalpa-ni40/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}

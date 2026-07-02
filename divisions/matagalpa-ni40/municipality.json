@@ -1,0 +1,587 @@
+[
+  {
+    "id": "NI4065",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ciudad Darío",
+      "en": "Ciudad Dario",
+      "slug": "ciudad-dario-ni4065"
+    },
+    "code": {
+      "id": "NI4065",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.679",
+      "lon": "-86.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Tuma - La Dalia",
+      "en": "El Tuma - La Dalia",
+      "slug": "el-tuma-la-dalia-ni4015"
+    },
+    "code": {
+      "id": "NI4015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.116",
+      "lon": "-85.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4050",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Esquipulas",
+      "en": "Esquipulas",
+      "slug": "esquipulas-ni4050"
+    },
+    "code": {
+      "id": "NI4050",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.706",
+      "lon": "-85.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Matagalpa",
+      "en": "Matagalpa",
+      "slug": "matagalpa-ni4030"
+    },
+    "code": {
+      "id": "NI4030",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.93",
+      "lon": "-85.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4040",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Matiguás",
+      "en": "Matiguas",
+      "slug": "matiguas-ni4040"
+    },
+    "code": {
+      "id": "NI4040",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.86",
+      "lon": "-85.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4045",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Muy Muy",
+      "en": "Muy Muy",
+      "slug": "muy-muy-ni4045"
+    },
+    "code": {
+      "id": "NI4045",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.756",
+      "lon": "-85.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rancho Grande",
+      "en": "Rancho Grande",
+      "slug": "rancho-grande-ni4005"
+    },
+    "code": {
+      "id": "NI4005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.213",
+      "lon": "-85.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Río Blanco",
+      "en": "Rio Blanco",
+      "slug": "rio-blanco-ni4010"
+    },
+    "code": {
+      "id": "NI4010",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.997",
+      "lon": "-85.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4055",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Dionisio",
+      "en": "San Dionisio",
+      "slug": "san-dionisio-ni4055"
+    },
+    "code": {
+      "id": "NI4055",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.775",
+      "lon": "-85.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Isidro",
+      "en": "San Isidro",
+      "slug": "san-isidro-ni4020"
+    },
+    "code": {
+      "id": "NI4020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.867",
+      "lon": "-86.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4035",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Ramón",
+      "en": "San Ramon",
+      "slug": "san-ramon-ni4035"
+    },
+    "code": {
+      "id": "NI4035",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.914",
+      "lon": "-85.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sébaco",
+      "en": "Sebaco",
+      "slug": "sebaco-ni4025"
+    },
+    "code": {
+      "id": "NI4025",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.921",
+      "lon": "-86.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4060",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Terrabona",
+      "en": "Terrabona",
+      "slug": "terrabona-ni4060"
+    },
+    "code": {
+      "id": "NI4060",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.725",
+      "lon": "-85.961"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

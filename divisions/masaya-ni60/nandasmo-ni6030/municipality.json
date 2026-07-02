@@ -1,0 +1,45 @@
+{
+  "id": "NI6030",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Nandasmo",
+    "en": "Nandasmo",
+    "slug": "nandasmo-ni6030"
+  },
+  "code": {
+    "id": "NI6030",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI60",
+    "level": 1,
+    "name": {
+      "local": "Masaya",
+      "en": "Masaya",
+      "slug": "masaya-ni60"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI60",
+      "level": 1,
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.919",
+    "lon": "-86.12"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "NI2510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Condega",
+      "en": "Condega",
+      "slug": "condega-ni2510"
+    },
+    "code": {
+      "id": "NI2510",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI25",
+        "level": 1,
+        "name": {
+          "local": "Estelí",
+          "en": "Esteli",
+          "slug": "esteli-ni25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.341",
+      "lon": "-86.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2515",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Estelí",
+      "en": "Esteli",
+      "slug": "esteli-ni2515"
+    },
+    "code": {
+      "id": "NI2515",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI25",
+        "level": 1,
+        "name": {
+          "local": "Estelí",
+          "en": "Esteli",
+          "slug": "esteli-ni25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.138",
+      "lon": "-86.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2525",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Trinidad",
+      "en": "La Trinidad",
+      "slug": "la-trinidad-ni2525"
+    },
+    "code": {
+      "id": "NI2525",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI25",
+        "level": 1,
+        "name": {
+          "local": "Estelí",
+          "en": "Esteli",
+          "slug": "esteli-ni25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.011",
+      "lon": "-86.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pueblo Nuevo",
+      "en": "Pueblo Nuevo",
+      "slug": "pueblo-nuevo-ni2505"
+    },
+    "code": {
+      "id": "NI2505",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI25",
+        "level": 1,
+        "name": {
+          "local": "Estelí",
+          "en": "Esteli",
+          "slug": "esteli-ni25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.351",
+      "lon": "-86.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan de Limay",
+      "en": "San Juan de Limay",
+      "slug": "san-juan-de-limay-ni2520"
+    },
+    "code": {
+      "id": "NI2520",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI25",
+        "level": 1,
+        "name": {
+          "local": "Estelí",
+          "en": "Esteli",
+          "slug": "esteli-ni25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.199",
+      "lon": "-86.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Nicolás",
+      "en": "San Nicolas",
+      "slug": "san-nicolas-ni2530"
+    },
+    "code": {
+      "id": "NI2530",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI25",
+        "level": 1,
+        "name": {
+          "local": "Estelí",
+          "en": "Esteli",
+          "slug": "esteli-ni25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.927",
+      "lon": "-86.373"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

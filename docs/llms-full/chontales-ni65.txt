@@ -1,0 +1,59 @@
+# Chontales — Nicaragua Administrative Divisions
+
+> 10 municipalitys
+> Code: NI65
+> Coordinates: 12.136, -85.199
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Acoyapa
+
+Code: NI6535, Coordinates: 11.835, -85.082
+
+
+### Comalapa
+
+Code: NI6505, Coordinates: 12.187, -85.554
+
+
+### El Coral
+
+Code: NI6550, Coordinates: 11.919, -84.69
+
+
+### Juigalpa
+
+Code: NI6510, Coordinates: 12.047, -85.392
+
+
+### La Libertad
+
+Code: NI6515, Coordinates: 12.378, -85.139
+
+
+### San Francisco de Cuapa
+
+Code: NI6545, Coordinates: 12.271, -85.36
+
+
+### San Pedro de Lóvago (San Pedro de Lovago)
+
+Code: NI6530, Coordinates: 12.137, -85.155
+
+
+### Santo Domingo
+
+Code: NI6520, Coordinates: 12.371, -84.939
+
+
+### Santo Tomás (Santo Tomas)
+
+Code: NI6525, Coordinates: 12.118, -85.007
+
+
+### Villa Sandino
+
+Code: NI6540, Coordinates: 12.05, -84.879
+
+

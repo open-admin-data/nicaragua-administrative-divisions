@@ -1,0 +1,45 @@
+{
+  "id": "NI9105",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Mulukukú",
+    "en": "Mulukuku",
+    "slug": "mulukuku-ni9105"
+  },
+  "code": {
+    "id": "NI9105",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI91",
+    "level": 1,
+    "name": {
+      "local": "Región Autónoma Costa Caribe Norte",
+      "en": "Region Autonoma Costa Caribe Norte",
+      "slug": "region-autonoma-costa-caribe-norte-ni91"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.266",
+    "lon": "-84.95"
+  },
+  "metadata": {},
+  "source": {}
+}

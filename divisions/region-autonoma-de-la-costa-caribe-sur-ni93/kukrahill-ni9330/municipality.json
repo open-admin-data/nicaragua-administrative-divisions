@@ -1,0 +1,45 @@
+{
+  "id": "NI9330",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Kukrahill",
+    "en": "Kukrahill",
+    "slug": "kukrahill-ni9330"
+  },
+  "code": {
+    "id": "NI9330",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI93",
+    "level": 1,
+    "name": {
+      "local": "Región Autónoma de la Costa Caribe Sur",
+      "en": "Region Autonoma de la Costa Caribe Sur",
+      "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.313",
+    "lon": "-83.91"
+  },
+  "metadata": {},
+  "source": {}
+}

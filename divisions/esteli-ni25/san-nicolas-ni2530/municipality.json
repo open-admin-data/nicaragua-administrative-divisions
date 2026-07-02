@@ -1,0 +1,45 @@
+{
+  "id": "NI2530",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Nicolás",
+    "en": "San Nicolas",
+    "slug": "san-nicolas-ni2530"
+  },
+  "code": {
+    "id": "NI2530",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI25",
+    "level": 1,
+    "name": {
+      "local": "Estelí",
+      "en": "Esteli",
+      "slug": "esteli-ni25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.927",
+    "lon": "-86.373"
+  },
+  "metadata": {},
+  "source": {}
+}

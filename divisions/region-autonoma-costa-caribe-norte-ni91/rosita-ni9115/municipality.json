@@ -1,0 +1,45 @@
+{
+  "id": "NI9115",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Rosita",
+    "en": "Rosita",
+    "slug": "rosita-ni9115"
+  },
+  "code": {
+    "id": "NI9115",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI91",
+    "level": 1,
+    "name": {
+      "local": "Región Autónoma Costa Caribe Norte",
+      "en": "Region Autonoma Costa Caribe Norte",
+      "slug": "region-autonoma-costa-caribe-norte-ni91"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.942",
+    "lon": "-84.287"
+  },
+  "metadata": {},
+  "source": {}
+}

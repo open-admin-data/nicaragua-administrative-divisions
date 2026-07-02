@@ -1,0 +1,33 @@
+{
+  "id": "NI10",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Jinotega",
+    "en": "Jinotega",
+    "slug": "jinotega-ni10"
+  },
+  "code": {
+    "id": "NI10",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.804",
+    "lon": "-85.394"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/jinotega-ni10/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}

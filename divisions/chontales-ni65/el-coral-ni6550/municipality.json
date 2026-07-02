@@ -1,0 +1,45 @@
+{
+  "id": "NI6550",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Coral",
+    "en": "El Coral",
+    "slug": "el-coral-ni6550"
+  },
+  "code": {
+    "id": "NI6550",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI65",
+    "level": 1,
+    "name": {
+      "local": "Chontales",
+      "en": "Chontales",
+      "slug": "chontales-ni65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.919",
+    "lon": "-84.69"
+  },
+  "metadata": {},
+  "source": {}
+}

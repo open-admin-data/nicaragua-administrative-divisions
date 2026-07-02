@@ -1,0 +1,362 @@
+[
+  {
+    "id": "NI1010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Cuá",
+      "en": "El Cua",
+      "slug": "el-cua-ni1010"
+    },
+    "code": {
+      "id": "NI1010",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.416",
+      "lon": "-85.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1035",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jinotega",
+      "en": "Jinotega",
+      "slug": "jinotega-ni1035"
+    },
+    "code": {
+      "id": "NI1035",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.17",
+      "lon": "-85.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Concordia",
+      "en": "La Concordia",
+      "slug": "la-concordia-ni1030"
+    },
+    "code": {
+      "id": "NI1030",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.195",
+      "lon": "-86.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1012",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José de Bocay",
+      "en": "San Jose de Bocay",
+      "slug": "san-jose-de-bocay-ni1012"
+    },
+    "code": {
+      "id": "NI1012",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.04",
+      "lon": "-85.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Rafael del Norte",
+      "en": "San Rafael del Norte",
+      "slug": "san-rafael-del-norte-ni1020"
+    },
+    "code": {
+      "id": "NI1020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.233",
+      "lon": "-86.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Sebastián de Yalí",
+      "en": "San Sebastian de Yalí",
+      "slug": "san-sebastian-de-yali-ni1025"
+    },
+    "code": {
+      "id": "NI1025",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.376",
+      "lon": "-86.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa María de Pantasma",
+      "en": "Santa Maria de Pantasma",
+      "slug": "santa-maria-de-pantasma-ni1015"
+    },
+    "code": {
+      "id": "NI1015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.399",
+      "lon": "-85.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Wiwilí de Jinotega",
+      "en": "Wiwili de Jinotega",
+      "slug": "wiwili-de-jinotega-ni1005"
+    },
+    "code": {
+      "id": "NI1005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.02",
+      "lon": "-85.468"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

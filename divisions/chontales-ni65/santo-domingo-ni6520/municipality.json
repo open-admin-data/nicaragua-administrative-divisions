@@ -1,0 +1,45 @@
+{
+  "id": "NI6520",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santo Domingo",
+    "en": "Santo Domingo",
+    "slug": "santo-domingo-ni6520"
+  },
+  "code": {
+    "id": "NI6520",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI65",
+    "level": 1,
+    "name": {
+      "local": "Chontales",
+      "en": "Chontales",
+      "slug": "chontales-ni65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.371",
+    "lon": "-84.939"
+  },
+  "metadata": {},
+  "source": {}
+}

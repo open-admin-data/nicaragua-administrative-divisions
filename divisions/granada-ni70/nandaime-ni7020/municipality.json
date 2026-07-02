@@ -1,0 +1,45 @@
+{
+  "id": "NI7020",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Nandaime",
+    "en": "Nandaime",
+    "slug": "nandaime-ni7020"
+  },
+  "code": {
+    "id": "NI7020",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI70",
+    "level": 1,
+    "name": {
+      "local": "Granada",
+      "en": "Granada",
+      "slug": "granada-ni70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI70",
+      "level": 1,
+      "name": {
+        "local": "Granada",
+        "en": "Granada",
+        "slug": "granada-ni70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.713",
+    "lon": "-86.021"
+  },
+  "metadata": {},
+  "source": {}
+}

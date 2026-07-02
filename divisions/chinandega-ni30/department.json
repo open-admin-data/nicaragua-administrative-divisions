@@ -1,0 +1,33 @@
+{
+  "id": "NI30",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Chinandega",
+    "en": "Chinandega",
+    "slug": "chinandega-ni30"
+  },
+  "code": {
+    "id": "NI30",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.885",
+    "lon": "-86.924"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/chinandega-ni30/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "NI7530",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Paz de Carazo",
+    "en": "La Paz de Carazo",
+    "slug": "la-paz-de-carazo-ni7530"
+  },
+  "code": {
+    "id": "NI7530",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI75",
+    "level": 1,
+    "name": {
+      "local": "Carazo",
+      "en": "Carazo",
+      "slug": "carazo-ni75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.819",
+    "lon": "-86.116"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,407 @@
+[
+  {
+    "id": "NI5540",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ciudad Sandino",
+      "en": "Ciudad Sandino",
+      "slug": "ciudad-sandino-ni5540"
+    },
+    "code": {
+      "id": "NI5540",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.144",
+      "lon": "-86.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5545",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Crucero",
+      "en": "El Crucero",
+      "slug": "el-crucero-ni5545"
+    },
+    "code": {
+      "id": "NI5545",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.994",
+      "lon": "-86.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5525",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Managua",
+      "en": "Managua",
+      "slug": "managua-ni5525"
+    },
+    "code": {
+      "id": "NI5525",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.098",
+      "lon": "-86.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5500",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mateare",
+      "en": "Mateare",
+      "slug": "mateare-ni5500"
+    },
+    "code": {
+      "id": "NI5500",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.201",
+      "lon": "-86.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Francisco Libre",
+      "en": "San Francisco Libre",
+      "slug": "san-francisco-libre-ni5505"
+    },
+    "code": {
+      "id": "NI5505",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.458",
+      "lon": "-86.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5535",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Rafael del Sur",
+      "en": "San Rafael del Sur",
+      "slug": "san-rafael-del-sur-ni5535"
+    },
+    "code": {
+      "id": "NI5535",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.836",
+      "lon": "-86.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ticuantepe",
+      "en": "Ticuantepe",
+      "slug": "ticuantepe-ni5530"
+    },
+    "code": {
+      "id": "NI5530",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.019",
+      "lon": "-86.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tipitapa",
+      "en": "Tipitapa",
+      "slug": "tipitapa-ni5510"
+    },
+    "code": {
+      "id": "NI5510",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.363",
+      "lon": "-86.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villa El Carmen",
+      "en": "Villa El Carmen",
+      "slug": "villa-el-carmen-ni5520"
+    },
+    "code": {
+      "id": "NI5520",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.016",
+      "lon": "-86.544"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "NI2520",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Juan de Limay",
+    "en": "San Juan de Limay",
+    "slug": "san-juan-de-limay-ni2520"
+  },
+  "code": {
+    "id": "NI2520",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI25",
+    "level": 1,
+    "name": {
+      "local": "Estelí",
+      "en": "Esteli",
+      "slug": "esteli-ni25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.199",
+    "lon": "-86.576"
+  },
+  "metadata": {},
+  "source": {}
+}

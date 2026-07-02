@@ -1,0 +1,74 @@
+# Chinandega — Nicaragua Administrative Divisions
+
+> 13 municipalitys
+> Code: NI30
+> Coordinates: 12.885, -86.924
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Chichigalpa
+
+Code: NI3060, Coordinates: 12.58, -87.037
+
+
+### Chinandega
+
+Code: NI3045, Coordinates: 12.697, -86.979
+
+
+### Cinco Pinos
+
+Code: NI3015, Coordinates: 13.208, -86.851
+
+
+### Corinto
+
+Code: NI3055, Coordinates: 12.485, -87.133
+
+
+### El Realejo
+
+Code: NI3050, Coordinates: 12.559, -87.187
+
+
+### El Viejo
+
+Code: NI3025, Coordinates: 12.822, -87.397
+
+
+### Posoltega
+
+Code: NI3065, Coordinates: 12.591, -86.957
+
+
+### Puerto Morazán (Puerto Morazan)
+
+Code: NI3030, Coordinates: 12.818, -87.213
+
+
+### San Francisco del Norte
+
+Code: NI3000, Coordinates: 13.217, -86.768
+
+
+### San Pedro del Norte
+
+Code: NI3005, Coordinates: 13.27, -86.844
+
+
+### Santo Tomás del Norte (Santo Tomas del Norte)
+
+Code: NI3020, Coordinates: 13.185, -86.906
+
+
+### Somotillo
+
+Code: NI3035, Coordinates: 12.992, -86.962
+
+
+### Villanueva
+
+Code: NI3040, Coordinates: 12.947, -86.791
+
+

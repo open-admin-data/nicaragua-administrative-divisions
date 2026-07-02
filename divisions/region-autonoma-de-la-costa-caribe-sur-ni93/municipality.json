@@ -1,0 +1,542 @@
+[
+  {
+    "id": "NI9340",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bluefields",
+      "en": "Bluefields",
+      "slug": "bluefields-ni9340"
+    },
+    "code": {
+      "id": "NI9340",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.6",
+      "lon": "-83.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9335",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Corn Island",
+      "en": "Corn Island",
+      "slug": "corn-island-ni9335"
+    },
+    "code": {
+      "id": "NI9335",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.162",
+      "lon": "-83.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9312",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Desembocadura de Río Grande",
+      "en": "Desembocadura de Rio Grande",
+      "slug": "desembocadura-de-rio-grande-ni9312"
+    },
+    "code": {
+      "id": "NI9312",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.031",
+      "lon": "-83.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9350",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Ayote",
+      "en": "El Ayote",
+      "slug": "el-ayote-ni9350"
+    },
+    "code": {
+      "id": "NI9350",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.535",
+      "lon": "-84.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9320",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Rama",
+      "en": "El Rama",
+      "slug": "el-rama-ni9320"
+    },
+    "code": {
+      "id": "NI9320",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.193",
+      "lon": "-84.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9316",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Tortuguero",
+      "en": "El Tortuguero",
+      "slug": "el-tortuguero-ni9316"
+    },
+    "code": {
+      "id": "NI9316",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.706",
+      "lon": "-84.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9330",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kukrahill",
+      "en": "Kukrahill",
+      "slug": "kukrahill-ni9330"
+    },
+    "code": {
+      "id": "NI9330",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.313",
+      "lon": "-83.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9310",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Cruz de Río Grande",
+      "en": "La Cruz de Rio Grande",
+      "slug": "la-cruz-de-rio-grande-ni9310"
+    },
+    "code": {
+      "id": "NI9310",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.025",
+      "lon": "-84.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9315",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Laguna de Perlas",
+      "en": "Laguna de Perlas",
+      "slug": "laguna-de-perlas-ni9315"
+    },
+    "code": {
+      "id": "NI9315",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.554",
+      "lon": "-83.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9325",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Muelle de Los Bueyes",
+      "en": "Muelle de Los Bueyes",
+      "slug": "muelle-de-los-bueyes-ni9325"
+    },
+    "code": {
+      "id": "NI9325",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.145",
+      "lon": "-84.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9345",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nueva Guinea",
+      "en": "Nueva Guinea",
+      "slug": "nueva-guinea-ni9345"
+    },
+    "code": {
+      "id": "NI9345",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.697",
+      "lon": "-84.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9305",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paiwas",
+      "en": "Paiwas",
+      "slug": "paiwas-ni9305"
+    },
+    "code": {
+      "id": "NI9305",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.903",
+      "lon": "-84.938"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "NI7005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Diriá",
+      "en": "Diria",
+      "slug": "diria-ni7005"
+    },
+    "code": {
+      "id": "NI7005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI70",
+      "level": 1,
+      "name": {
+        "local": "Granada",
+        "en": "Granada",
+        "slug": "granada-ni70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI70",
+        "level": 1,
+        "name": {
+          "local": "Granada",
+          "en": "Granada",
+          "slug": "granada-ni70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.861",
+      "lon": "-86.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Diriomo",
+      "en": "Diriomo",
+      "slug": "diriomo-ni7010"
+    },
+    "code": {
+      "id": "NI7010",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI70",
+      "level": 1,
+      "name": {
+        "local": "Granada",
+        "en": "Granada",
+        "slug": "granada-ni70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI70",
+        "level": 1,
+        "name": {
+          "local": "Granada",
+          "en": "Granada",
+          "slug": "granada-ni70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.847",
+      "lon": "-86.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Granada",
+      "en": "Granada",
+      "slug": "granada-ni7015"
+    },
+    "code": {
+      "id": "NI7015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI70",
+      "level": 1,
+      "name": {
+        "local": "Granada",
+        "en": "Granada",
+        "slug": "granada-ni70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI70",
+        "level": 1,
+        "name": {
+          "local": "Granada",
+          "en": "Granada",
+          "slug": "granada-ni70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.739",
+      "lon": "-85.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nandaime",
+      "en": "Nandaime",
+      "slug": "nandaime-ni7020"
+    },
+    "code": {
+      "id": "NI7020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI70",
+      "level": 1,
+      "name": {
+        "local": "Granada",
+        "en": "Granada",
+        "slug": "granada-ni70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI70",
+        "level": 1,
+        "name": {
+          "local": "Granada",
+          "en": "Granada",
+          "slug": "granada-ni70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.713",
+      "lon": "-86.021"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

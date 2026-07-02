@@ -1,0 +1,362 @@
+[
+  {
+    "id": "NI9120",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bonanza",
+      "en": "Bonanza",
+      "slug": "bonanza-ni9120"
+    },
+    "code": {
+      "id": "NI9120",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.041",
+      "lon": "-84.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9105",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mulukukú",
+      "en": "Mulukuku",
+      "slug": "mulukuku-ni9105"
+    },
+    "code": {
+      "id": "NI9105",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.266",
+      "lon": "-84.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9135",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Prinzapolka",
+      "en": "Prinzapolka",
+      "slug": "prinzapolka-ni9135"
+    },
+    "code": {
+      "id": "NI9135",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.528",
+      "lon": "-84.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9110",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Cabezas",
+      "en": "Puerto Cabezas",
+      "slug": "puerto-cabezas-ni9110"
+    },
+    "code": {
+      "id": "NI9110",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.166",
+      "lon": "-83.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9115",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rosita",
+      "en": "Rosita",
+      "slug": "rosita-ni9115"
+    },
+    "code": {
+      "id": "NI9115",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.942",
+      "lon": "-84.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9106",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Siuna",
+      "en": "Siuna",
+      "slug": "siuna-ni9106"
+    },
+    "code": {
+      "id": "NI9106",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.641",
+      "lon": "-84.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9125",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Waslala",
+      "en": "Waslala",
+      "slug": "waslala-ni9125"
+    },
+    "code": {
+      "id": "NI9125",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.376",
+      "lon": "-85.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9107",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Waspam",
+      "en": "Waspam",
+      "slug": "waspam-ni9107"
+    },
+    "code": {
+      "id": "NI9107",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.577",
+      "lon": "-84.351"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

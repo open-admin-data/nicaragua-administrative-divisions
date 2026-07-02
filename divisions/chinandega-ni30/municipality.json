@@ -1,0 +1,587 @@
+[
+  {
+    "id": "NI3060",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chichigalpa",
+      "en": "Chichigalpa",
+      "slug": "chichigalpa-ni3060"
+    },
+    "code": {
+      "id": "NI3060",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.58",
+      "lon": "-87.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3045",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chinandega",
+      "en": "Chinandega",
+      "slug": "chinandega-ni3045"
+    },
+    "code": {
+      "id": "NI3045",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.697",
+      "lon": "-86.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cinco Pinos",
+      "en": "Cinco Pinos",
+      "slug": "cinco-pinos-ni3015"
+    },
+    "code": {
+      "id": "NI3015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.208",
+      "lon": "-86.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3055",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Corinto",
+      "en": "Corinto",
+      "slug": "corinto-ni3055"
+    },
+    "code": {
+      "id": "NI3055",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.485",
+      "lon": "-87.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3050",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Realejo",
+      "en": "El Realejo",
+      "slug": "el-realejo-ni3050"
+    },
+    "code": {
+      "id": "NI3050",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.559",
+      "lon": "-87.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Viejo",
+      "en": "El Viejo",
+      "slug": "el-viejo-ni3025"
+    },
+    "code": {
+      "id": "NI3025",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.822",
+      "lon": "-87.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3065",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Posoltega",
+      "en": "Posoltega",
+      "slug": "posoltega-ni3065"
+    },
+    "code": {
+      "id": "NI3065",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.591",
+      "lon": "-86.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Morazán",
+      "en": "Puerto Morazan",
+      "slug": "puerto-morazan-ni3030"
+    },
+    "code": {
+      "id": "NI3030",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.818",
+      "lon": "-87.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3000",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Francisco del Norte",
+      "en": "San Francisco del Norte",
+      "slug": "san-francisco-del-norte-ni3000"
+    },
+    "code": {
+      "id": "NI3000",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.217",
+      "lon": "-86.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Pedro del Norte",
+      "en": "San Pedro del Norte",
+      "slug": "san-pedro-del-norte-ni3005"
+    },
+    "code": {
+      "id": "NI3005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.27",
+      "lon": "-86.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santo Tomás del Norte",
+      "en": "Santo Tomas del Norte",
+      "slug": "santo-tomas-del-norte-ni3020"
+    },
+    "code": {
+      "id": "NI3020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.185",
+      "lon": "-86.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3035",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Somotillo",
+      "en": "Somotillo",
+      "slug": "somotillo-ni3035"
+    },
+    "code": {
+      "id": "NI3035",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.992",
+      "lon": "-86.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3040",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villanueva",
+      "en": "Villanueva",
+      "slug": "villanueva-ni3040"
+    },
+    "code": {
+      "id": "NI3040",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.947",
+      "lon": "-86.791"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

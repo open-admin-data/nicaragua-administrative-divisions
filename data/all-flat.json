@@ -1,0 +1,566 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/ni/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/nicaragua-administrative-divisions",
+  "data": [
+    {
+      "id": "NI05",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      },
+      "code": {
+        "id": "NI05",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 12
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "13.772",
+        "lon": "-86.059"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/nueva-segovia-ni05/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI10",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      },
+      "code": {
+        "id": "NI10",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 8
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "13.804",
+        "lon": "-85.394"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/jinotega-ni10/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI20",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      },
+      "code": {
+        "id": "NI20",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 9
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "13.427",
+        "lon": "-86.403"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/madriz-ni20/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI25",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      },
+      "code": {
+        "id": "NI25",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 6
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "13.146",
+        "lon": "-86.471"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/esteli-ni25/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI30",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      },
+      "code": {
+        "id": "NI30",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 13
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "12.885",
+        "lon": "-86.924"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/chinandega-ni30/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI35",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      },
+      "code": {
+        "id": "NI35",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 10
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "12.558",
+        "lon": "-86.647"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/leon-ni35/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI40",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      },
+      "code": {
+        "id": "NI40",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 13
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "12.94",
+        "lon": "-85.696"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/matagalpa-ni40/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI50",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      },
+      "code": {
+        "id": "NI50",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 6
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "12.432",
+        "lon": "-85.576"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/boaco-ni50/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI55",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      },
+      "code": {
+        "id": "NI55",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 9
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "12.181",
+        "lon": "-86.03"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/managua-ni55/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI60",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      },
+      "code": {
+        "id": "NI60",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 9
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "11.994",
+        "lon": "-86.088"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/masaya-ni60/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI65",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      },
+      "code": {
+        "id": "NI65",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 10
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "12.136",
+        "lon": "-85.199"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/chontales-ni65/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI70",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Granada",
+        "en": "Granada",
+        "slug": "granada-ni70"
+      },
+      "code": {
+        "id": "NI70",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 4
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "11.909",
+        "lon": "-85.957"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/granada-ni70/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI75",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      },
+      "code": {
+        "id": "NI75",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 8
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "11.736",
+        "lon": "-86.27"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/carazo-ni75/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI80",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      },
+      "code": {
+        "id": "NI80",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 10
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "11.372",
+        "lon": "-85.882"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/rivas-ni80/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI85",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Río San Juan",
+        "en": "Rio San Juan",
+        "slug": "rio-san-juan-ni85"
+      },
+      "code": {
+        "id": "NI85",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 6
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "11.295",
+        "lon": "-84.586"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/rio-san-juan-ni85/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI91",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      },
+      "code": {
+        "id": "NI91",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 8
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "14.025",
+        "lon": "-84.133"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/region-autonoma-costa-caribe-norte-ni91/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    },
+    {
+      "id": "NI93",
+      "level": 1,
+      "level_name": {
+        "local": "Departamento",
+        "en": "Department"
+      },
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      },
+      "code": {
+        "id": "NI93",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "municipality": 12
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "12.174",
+        "lon": "-84.306"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/ni/departments/region-autonoma-de-la-costa-caribe-sur-ni93/",
+        "api": "https://openadmindata.org/api/ni/"
+      }
+    }
+  ]
+}

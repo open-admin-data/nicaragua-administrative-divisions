@@ -1,0 +1,33 @@
+{
+  "id": "NI55",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Managua",
+    "en": "Managua",
+    "slug": "managua-ni55"
+  },
+  "code": {
+    "id": "NI55",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.181",
+    "lon": "-86.03"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/managua-ni55/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}

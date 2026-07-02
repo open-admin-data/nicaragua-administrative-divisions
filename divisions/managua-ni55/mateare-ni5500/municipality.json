@@ -1,0 +1,45 @@
+{
+  "id": "NI5500",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Mateare",
+    "en": "Mateare",
+    "slug": "mateare-ni5500"
+  },
+  "code": {
+    "id": "NI5500",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI55",
+    "level": 1,
+    "name": {
+      "local": "Managua",
+      "en": "Managua",
+      "slug": "managua-ni55"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.201",
+    "lon": "-86.419"
+  },
+  "metadata": {},
+  "source": {}
+}

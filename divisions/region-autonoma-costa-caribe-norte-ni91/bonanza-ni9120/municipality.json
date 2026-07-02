@@ -1,0 +1,45 @@
+{
+  "id": "NI9120",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Bonanza",
+    "en": "Bonanza",
+    "slug": "bonanza-ni9120"
+  },
+  "code": {
+    "id": "NI9120",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI91",
+    "level": 1,
+    "name": {
+      "local": "Región Autónoma Costa Caribe Norte",
+      "en": "Region Autonoma Costa Caribe Norte",
+      "slug": "region-autonoma-costa-caribe-norte-ni91"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.041",
+    "lon": "-84.629"
+  },
+  "metadata": {},
+  "source": {}
+}

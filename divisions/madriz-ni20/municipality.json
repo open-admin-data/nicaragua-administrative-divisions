@@ -1,0 +1,407 @@
+[
+  {
+    "id": "NI2040",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Las Sabanas",
+      "en": "Las Sabanas",
+      "slug": "las-sabanas-ni2040"
+    },
+    "code": {
+      "id": "NI2040",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.341",
+      "lon": "-86.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Palacagüina",
+      "en": "Palacaguina",
+      "slug": "palacaguina-ni2025"
+    },
+    "code": {
+      "id": "NI2025",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.458",
+      "lon": "-86.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2045",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José de Cusmapa",
+      "en": "San Jose de Cusmapa",
+      "slug": "san-jose-de-cusmapa-ni2045"
+    },
+    "code": {
+      "id": "NI2045",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.259",
+      "lon": "-86.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan del Río Coco",
+      "en": "San Juan del Rio Coco",
+      "slug": "san-juan-del-rio-coco-ni2020"
+    },
+    "code": {
+      "id": "NI2020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.53",
+      "lon": "-86.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2035",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Lucas",
+      "en": "San Lucas",
+      "slug": "san-lucas-ni2035"
+    },
+    "code": {
+      "id": "NI2035",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.397",
+      "lon": "-86.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Somoto",
+      "en": "Somoto",
+      "slug": "somoto-ni2005"
+    },
+    "code": {
+      "id": "NI2005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.544",
+      "lon": "-86.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Telpaneca",
+      "en": "Telpaneca",
+      "slug": "telpaneca-ni2015"
+    },
+    "code": {
+      "id": "NI2015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.508",
+      "lon": "-86.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Totogalpa",
+      "en": "Totogalpa",
+      "slug": "totogalpa-ni2010"
+    },
+    "code": {
+      "id": "NI2010",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.542",
+      "lon": "-86.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Yalagüina",
+      "en": "Yalaguina",
+      "slug": "yalaguina-ni2030"
+    },
+    "code": {
+      "id": "NI2030",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.473",
+      "lon": "-86.49"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

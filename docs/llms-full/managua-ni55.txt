@@ -1,0 +1,54 @@
+# Managua — Nicaragua Administrative Divisions
+
+> 9 municipalitys
+> Code: NI55
+> Coordinates: 12.181, -86.03
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Ciudad Sandino
+
+Code: NI5540, Coordinates: 12.144, -86.366
+
+
+### El Crucero
+
+Code: NI5545, Coordinates: 11.994, -86.356
+
+
+### Managua
+
+Code: NI5525, Coordinates: 12.098, -86.27
+
+
+### Mateare
+
+Code: NI5500, Coordinates: 12.201, -86.419
+
+
+### San Francisco Libre
+
+Code: NI5505, Coordinates: 12.458, -86.192
+
+
+### San Rafael del Sur
+
+Code: NI5535, Coordinates: 11.836, -86.456
+
+
+### Ticuantepe
+
+Code: NI5530, Coordinates: 12.019, -86.219
+
+
+### Tipitapa
+
+Code: NI5510, Coordinates: 12.363, -86.028
+
+
+### Villa El Carmen
+
+Code: NI5520, Coordinates: 12.016, -86.544
+
+

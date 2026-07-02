@@ -1,0 +1,69 @@
+# Nueva Segovia — Nicaragua Administrative Divisions
+
+> 12 municipalitys
+> Code: NI05
+> Coordinates: 13.772, -86.059
+> Last updated: 2026-07-02. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Ciudad Antigua
+
+Code: NI0550, Coordinates: 13.648, -86.283
+
+
+### Dipilto
+
+Code: NI0530, Coordinates: 13.738, -86.519
+
+
+### Jalapa
+
+Code: NI0505, Coordinates: 13.931, -86.068
+
+
+### Jícaro (Jicaro)
+
+Code: NI0515, Coordinates: 13.724, -86.151
+
+
+### Macuelizo
+
+Code: NI0535, Coordinates: 13.682, -86.619
+
+
+### Mozonte
+
+Code: NI0525, Coordinates: 13.678, -86.413
+
+
+### Murra
+
+Code: NI0510, Coordinates: 13.791, -85.97
+
+
+### Ocotal
+
+Code: NI0545, Coordinates: 13.642, -86.496
+
+
+### Quilalí (Quilali)
+
+Code: NI0555, Coordinates: 13.572, -86.017
+
+
+### San Fernando
+
+Code: NI0520, Coordinates: 13.744, -86.308
+
+
+### Santa María (Santa Maria)
+
+Code: NI0540, Coordinates: 13.719, -86.708
+
+
+### Wiwilí de Nueva Segovia (Wiwili de Nueva Segovia)
+
+Code: NI0560, Coordinates: 13.68, -85.865
+
+

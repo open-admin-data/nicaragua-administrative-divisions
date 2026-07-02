@@ -1,0 +1,45 @@
+{
+  "id": "NI5020",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santa Lucía",
+    "en": "Santa Lucia",
+    "slug": "santa-lucia-ni5020"
+  },
+  "code": {
+    "id": "NI5020",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI50",
+    "level": 1,
+    "name": {
+      "local": "Boaco",
+      "en": "Boaco",
+      "slug": "boaco-ni50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.514",
+    "lon": "-85.72"
+  },
+  "metadata": {},
+  "source": {}
+}

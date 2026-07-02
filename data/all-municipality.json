@@ -1,0 +1,6887 @@
+[
+  {
+    "id": "NI5530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ticuantepe",
+      "en": "Ticuantepe",
+      "slug": "ticuantepe-ni5530"
+    },
+    "code": {
+      "id": "NI5530",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.019",
+      "lon": "-86.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Achuapa",
+      "en": "Achuapa",
+      "slug": "achuapa-ni3505"
+    },
+    "code": {
+      "id": "NI3505",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.045",
+      "lon": "-86.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8045",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan del Sur",
+      "en": "San Juan del Sur",
+      "slug": "san-juan-del-sur-ni8045"
+    },
+    "code": {
+      "id": "NI8045",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.215",
+      "lon": "-85.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5535",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Rafael del Sur",
+      "en": "San Rafael del Sur",
+      "slug": "san-rafael-del-sur-ni5535"
+    },
+    "code": {
+      "id": "NI5535",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.836",
+      "lon": "-86.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9107",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Waspam",
+      "en": "Waspam",
+      "slug": "waspam-ni9107"
+    },
+    "code": {
+      "id": "NI9107",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.577",
+      "lon": "-84.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Tuma - La Dalia",
+      "en": "El Tuma - La Dalia",
+      "slug": "el-tuma-la-dalia-ni4015"
+    },
+    "code": {
+      "id": "NI4015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.116",
+      "lon": "-85.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3035",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Somotillo",
+      "en": "Somotillo",
+      "slug": "somotillo-ni3035"
+    },
+    "code": {
+      "id": "NI3035",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.992",
+      "lon": "-86.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7515",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dolores",
+      "en": "Dolores",
+      "slug": "dolores-ni7515"
+    },
+    "code": {
+      "id": "NI7515",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.855",
+      "lon": "-86.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0515",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jícaro",
+      "en": "Jicaro",
+      "slug": "jicaro-ni0515"
+    },
+    "code": {
+      "id": "NI0515",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.724",
+      "lon": "-86.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9106",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Siuna",
+      "en": "Siuna",
+      "slug": "siuna-ni9106"
+    },
+    "code": {
+      "id": "NI9106",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.641",
+      "lon": "-84.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9120",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bonanza",
+      "en": "Bonanza",
+      "slug": "bonanza-ni9120"
+    },
+    "code": {
+      "id": "NI9120",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.041",
+      "lon": "-84.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan de Nicaragua",
+      "en": "San Juan de Nicaragua",
+      "slug": "san-juan-de-nicaragua-ni8530"
+    },
+    "code": {
+      "id": "NI8530",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI85",
+      "level": 1,
+      "name": {
+        "local": "Río San Juan",
+        "en": "Rio San Juan",
+        "slug": "rio-san-juan-ni85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI85",
+        "level": 1,
+        "name": {
+          "local": "Río San Juan",
+          "en": "Rio San Juan",
+          "slug": "rio-san-juan-ni85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.921",
+      "lon": "-83.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3065",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Posoltega",
+      "en": "Posoltega",
+      "slug": "posoltega-ni3065"
+    },
+    "code": {
+      "id": "NI3065",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.591",
+      "lon": "-86.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cinco Pinos",
+      "en": "Cinco Pinos",
+      "slug": "cinco-pinos-ni3015"
+    },
+    "code": {
+      "id": "NI3015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.208",
+      "lon": "-86.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-ni8020"
+    },
+    "code": {
+      "id": "NI8020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.58",
+      "lon": "-85.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Totogalpa",
+      "en": "Totogalpa",
+      "slug": "totogalpa-ni2010"
+    },
+    "code": {
+      "id": "NI2010",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.542",
+      "lon": "-86.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Diriá",
+      "en": "Diria",
+      "slug": "diria-ni7005"
+    },
+    "code": {
+      "id": "NI7005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI70",
+      "level": 1,
+      "name": {
+        "local": "Granada",
+        "en": "Granada",
+        "slug": "granada-ni70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI70",
+        "level": 1,
+        "name": {
+          "local": "Granada",
+          "en": "Granada",
+          "slug": "granada-ni70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.861",
+      "lon": "-86.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9310",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Cruz de Río Grande",
+      "en": "La Cruz de Rio Grande",
+      "slug": "la-cruz-de-rio-grande-ni9310"
+    },
+    "code": {
+      "id": "NI9310",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.025",
+      "lon": "-84.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4065",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ciudad Darío",
+      "en": "Ciudad Dario",
+      "slug": "ciudad-dario-ni4065"
+    },
+    "code": {
+      "id": "NI4065",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.679",
+      "lon": "-86.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jalapa",
+      "en": "Jalapa",
+      "slug": "jalapa-ni0505"
+    },
+    "code": {
+      "id": "NI0505",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.931",
+      "lon": "-86.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Somoto",
+      "en": "Somoto",
+      "slug": "somoto-ni2005"
+    },
+    "code": {
+      "id": "NI2005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.544",
+      "lon": "-86.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3000",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Francisco del Norte",
+      "en": "San Francisco del Norte",
+      "slug": "san-francisco-del-norte-ni3000"
+    },
+    "code": {
+      "id": "NI3000",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.217",
+      "lon": "-86.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Fernando",
+      "en": "San Fernando",
+      "slug": "san-fernando-ni0520"
+    },
+    "code": {
+      "id": "NI0520",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.744",
+      "lon": "-86.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Cuá",
+      "en": "El Cua",
+      "slug": "el-cua-ni1010"
+    },
+    "code": {
+      "id": "NI1010",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.416",
+      "lon": "-85.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4055",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Dionisio",
+      "en": "San Dionisio",
+      "slug": "san-dionisio-ni4055"
+    },
+    "code": {
+      "id": "NI4055",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.775",
+      "lon": "-85.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Diriamba",
+      "en": "Diriamba",
+      "slug": "diriamba-ni7520"
+    },
+    "code": {
+      "id": "NI7520",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.766",
+      "lon": "-86.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4040",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Matiguás",
+      "en": "Matiguas",
+      "slug": "matiguas-ni4040"
+    },
+    "code": {
+      "id": "NI4040",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.86",
+      "lon": "-85.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6045",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Niquinohomo",
+      "en": "Niquinohomo",
+      "slug": "niquinohomo-ni6045"
+    },
+    "code": {
+      "id": "NI6045",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI60",
+      "level": 1,
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI60",
+        "level": 1,
+        "name": {
+          "local": "Masaya",
+          "en": "Masaya",
+          "slug": "masaya-ni60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.88",
+      "lon": "-86.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Concepción",
+      "en": "La Concepcion",
+      "slug": "la-concepcion-ni6020"
+    },
+    "code": {
+      "id": "NI6020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI60",
+      "level": 1,
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI60",
+        "level": 1,
+        "name": {
+          "local": "Masaya",
+          "en": "Masaya",
+          "slug": "masaya-ni60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.956",
+      "lon": "-86.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Isidro",
+      "en": "San Isidro",
+      "slug": "san-isidro-ni4020"
+    },
+    "code": {
+      "id": "NI4020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.867",
+      "lon": "-86.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José de Los Remates",
+      "en": "San Jose de Los Remates",
+      "slug": "san-jose-de-los-remates-ni5005"
+    },
+    "code": {
+      "id": "NI5005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI50",
+        "level": 1,
+        "name": {
+          "local": "Boaco",
+          "en": "Boaco",
+          "slug": "boaco-ni50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.595",
+      "lon": "-85.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Belén",
+      "en": "Belen",
+      "slug": "belen-ni8010"
+    },
+    "code": {
+      "id": "NI8010",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.548",
+      "lon": "-85.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9340",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bluefields",
+      "en": "Bluefields",
+      "slug": "bluefields-ni9340"
+    },
+    "code": {
+      "id": "NI9340",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.6",
+      "lon": "-83.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tipitapa",
+      "en": "Tipitapa",
+      "slug": "tipitapa-ni5510"
+    },
+    "code": {
+      "id": "NI5510",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.363",
+      "lon": "-86.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0555",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Quilalí",
+      "en": "Quilali",
+      "slug": "quilali-ni0555"
+    },
+    "code": {
+      "id": "NI0555",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.572",
+      "lon": "-86.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Lucía",
+      "en": "Santa Lucia",
+      "slug": "santa-lucia-ni5020"
+    },
+    "code": {
+      "id": "NI5020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI50",
+        "level": 1,
+        "name": {
+          "local": "Boaco",
+          "en": "Boaco",
+          "slug": "boaco-ni50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.514",
+      "lon": "-85.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8515",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Miguelito",
+      "en": "San Miguelito",
+      "slug": "san-miguelito-ni8515"
+    },
+    "code": {
+      "id": "NI8515",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI85",
+      "level": 1,
+      "name": {
+        "local": "Río San Juan",
+        "en": "Rio San Juan",
+        "slug": "rio-san-juan-ni85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI85",
+        "level": 1,
+        "name": {
+          "local": "Río San Juan",
+          "en": "Rio San Juan",
+          "slug": "rio-san-juan-ni85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.433",
+      "lon": "-84.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6525",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santo Tomás",
+      "en": "Santo Tomas",
+      "slug": "santo-tomas-ni6525"
+    },
+    "code": {
+      "id": "NI6525",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.118",
+      "lon": "-85.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sébaco",
+      "en": "Sebaco",
+      "slug": "sebaco-ni4025"
+    },
+    "code": {
+      "id": "NI4025",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.921",
+      "lon": "-86.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9345",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nueva Guinea",
+      "en": "Nueva Guinea",
+      "slug": "nueva-guinea-ni9345"
+    },
+    "code": {
+      "id": "NI9345",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.697",
+      "lon": "-84.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5540",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ciudad Sandino",
+      "en": "Ciudad Sandino",
+      "slug": "ciudad-sandino-ni5540"
+    },
+    "code": {
+      "id": "NI5540",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.144",
+      "lon": "-86.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nandasmo",
+      "en": "Nandasmo",
+      "slug": "nandasmo-ni6030"
+    },
+    "code": {
+      "id": "NI6030",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI60",
+      "level": 1,
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI60",
+        "level": 1,
+        "name": {
+          "local": "Masaya",
+          "en": "Masaya",
+          "slug": "masaya-ni60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.919",
+      "lon": "-86.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7525",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Rosario",
+      "en": "El Rosario",
+      "slug": "el-rosario-ni7525"
+    },
+    "code": {
+      "id": "NI7525",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.836",
+      "lon": "-86.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Wiwilí de Jinotega",
+      "en": "Wiwili de Jinotega",
+      "slug": "wiwili-de-jinotega-ni1005"
+    },
+    "code": {
+      "id": "NI1005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.02",
+      "lon": "-85.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9320",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Rama",
+      "en": "El Rama",
+      "slug": "el-rama-ni9320"
+    },
+    "code": {
+      "id": "NI9320",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.193",
+      "lon": "-84.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6515",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Libertad",
+      "en": "La Libertad",
+      "slug": "la-libertad-ni6515"
+    },
+    "code": {
+      "id": "NI6515",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.378",
+      "lon": "-85.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Jicaral",
+      "en": "El Jicaral",
+      "slug": "el-jicaral-ni3520"
+    },
+    "code": {
+      "id": "NI3520",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.625",
+      "lon": "-86.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9325",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Muelle de Los Bueyes",
+      "en": "Muelle de Los Bueyes",
+      "slug": "muelle-de-los-bueyes-ni9325"
+    },
+    "code": {
+      "id": "NI9325",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.145",
+      "lon": "-84.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3545",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Paz Centro",
+      "en": "La Paz Centro",
+      "slug": "la-paz-centro-ni3545"
+    },
+    "code": {
+      "id": "NI3545",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.388",
+      "lon": "-86.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Francisco Libre",
+      "en": "San Francisco Libre",
+      "slug": "san-francisco-libre-ni5505"
+    },
+    "code": {
+      "id": "NI5505",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.458",
+      "lon": "-86.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3525",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Larreynaga",
+      "en": "Larreynaga",
+      "slug": "larreynaga-ni3525"
+    },
+    "code": {
+      "id": "NI3525",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.646",
+      "lon": "-86.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Juigalpa",
+      "en": "Juigalpa",
+      "slug": "juigalpa-ni6510"
+    },
+    "code": {
+      "id": "NI6510",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.047",
+      "lon": "-85.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0525",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mozonte",
+      "en": "Mozonte",
+      "slug": "mozonte-ni0525"
+    },
+    "code": {
+      "id": "NI0525",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.678",
+      "lon": "-86.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Murra",
+      "en": "Murra",
+      "slug": "murra-ni0510"
+    },
+    "code": {
+      "id": "NI0510",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.791",
+      "lon": "-85.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dipilto",
+      "en": "Dipilto",
+      "slug": "dipilto-ni0530"
+    },
+    "code": {
+      "id": "NI0530",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.738",
+      "lon": "-86.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan del Río Coco",
+      "en": "San Juan del Rio Coco",
+      "slug": "san-juan-del-rio-coco-ni2020"
+    },
+    "code": {
+      "id": "NI2020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.53",
+      "lon": "-86.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9115",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rosita",
+      "en": "Rosita",
+      "slug": "rosita-ni9115"
+    },
+    "code": {
+      "id": "NI9115",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.942",
+      "lon": "-84.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Yalagüina",
+      "en": "Yalaguina",
+      "slug": "yalaguina-ni2030"
+    },
+    "code": {
+      "id": "NI2030",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.473",
+      "lon": "-86.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Comalapa",
+      "en": "Comalapa",
+      "slug": "comalapa-ni6505"
+    },
+    "code": {
+      "id": "NI6505",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.187",
+      "lon": "-85.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9305",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paiwas",
+      "en": "Paiwas",
+      "slug": "paiwas-ni9305"
+    },
+    "code": {
+      "id": "NI9305",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.903",
+      "lon": "-84.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7535",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Teresa",
+      "en": "Santa Teresa",
+      "slug": "santa-teresa-ni7535"
+    },
+    "code": {
+      "id": "NI7535",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.673",
+      "lon": "-86.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Morrito",
+      "en": "Morrito",
+      "slug": "morrito-ni8505"
+    },
+    "code": {
+      "id": "NI8505",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI85",
+      "level": 1,
+      "name": {
+        "local": "Río San Juan",
+        "en": "Rio San Juan",
+        "slug": "rio-san-juan-ni85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI85",
+        "level": 1,
+        "name": {
+          "local": "Río San Juan",
+          "en": "Rio San Juan",
+          "slug": "rio-san-juan-ni85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.643",
+      "lon": "-84.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8040",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rivas",
+      "en": "Rivas",
+      "slug": "rivas-ni8040"
+    },
+    "code": {
+      "id": "NI8040",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.343",
+      "lon": "-85.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9135",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Prinzapolka",
+      "en": "Prinzapolka",
+      "slug": "prinzapolka-ni9135"
+    },
+    "code": {
+      "id": "NI9135",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.528",
+      "lon": "-84.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Teustepe",
+      "en": "Teustepe",
+      "slug": "teustepe-ni5025"
+    },
+    "code": {
+      "id": "NI5025",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI50",
+        "level": 1,
+        "name": {
+          "local": "Boaco",
+          "en": "Boaco",
+          "slug": "boaco-ni50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.417",
+      "lon": "-85.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3060",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chichigalpa",
+      "en": "Chichigalpa",
+      "slug": "chichigalpa-ni3060"
+    },
+    "code": {
+      "id": "NI3060",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.58",
+      "lon": "-87.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3515",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Rosa del Peñón",
+      "en": "Santa Rosa del Penon",
+      "slug": "santa-rosa-del-penon-ni3515"
+    },
+    "code": {
+      "id": "NI3515",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.809",
+      "lon": "-86.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Almendro",
+      "en": "El Almendro",
+      "slug": "el-almendro-ni8510"
+    },
+    "code": {
+      "id": "NI8510",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI85",
+      "level": 1,
+      "name": {
+        "local": "Río San Juan",
+        "en": "Rio San Juan",
+        "slug": "rio-san-juan-ni85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI85",
+        "level": 1,
+        "name": {
+          "local": "Río San Juan",
+          "en": "Rio San Juan",
+          "slug": "rio-san-juan-ni85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.714",
+      "lon": "-84.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1035",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jinotega",
+      "en": "Jinotega",
+      "slug": "jinotega-ni1035"
+    },
+    "code": {
+      "id": "NI1035",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.17",
+      "lon": "-85.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2040",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Las Sabanas",
+      "en": "Las Sabanas",
+      "slug": "las-sabanas-ni2040"
+    },
+    "code": {
+      "id": "NI2040",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.341",
+      "lon": "-86.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villa El Carmen",
+      "en": "Villa El Carmen",
+      "slug": "villa-el-carmen-ni5520"
+    },
+    "code": {
+      "id": "NI5520",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.016",
+      "lon": "-86.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa María de Pantasma",
+      "en": "Santa Maria de Pantasma",
+      "slug": "santa-maria-de-pantasma-ni1015"
+    },
+    "code": {
+      "id": "NI1015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.399",
+      "lon": "-85.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Telica",
+      "en": "Telica",
+      "slug": "telica-ni3530"
+    },
+    "code": {
+      "id": "NI3530",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.611",
+      "lon": "-86.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3040",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villanueva",
+      "en": "Villanueva",
+      "slug": "villanueva-ni3040"
+    },
+    "code": {
+      "id": "NI3040",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.947",
+      "lon": "-86.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nindirí",
+      "en": "Nindiri",
+      "slug": "nindiri-ni6005"
+    },
+    "code": {
+      "id": "NI6005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI60",
+      "level": 1,
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI60",
+        "level": 1,
+        "name": {
+          "local": "Masaya",
+          "en": "Masaya",
+          "slug": "masaya-ni60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.054",
+      "lon": "-86.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9330",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kukrahill",
+      "en": "Kukrahill",
+      "slug": "kukrahill-ni9330"
+    },
+    "code": {
+      "id": "NI9330",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.313",
+      "lon": "-83.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Lorenzo",
+      "en": "San Lorenzo",
+      "slug": "san-lorenzo-ni5030"
+    },
+    "code": {
+      "id": "NI5030",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI50",
+        "level": 1,
+        "name": {
+          "local": "Boaco",
+          "en": "Boaco",
+          "slug": "boaco-ni50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.246",
+      "lon": "-85.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9105",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mulukukú",
+      "en": "Mulukuku",
+      "slug": "mulukuku-ni9105"
+    },
+    "code": {
+      "id": "NI9105",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.266",
+      "lon": "-84.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6545",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Francisco de Cuapa",
+      "en": "San Francisco de Cuapa",
+      "slug": "san-francisco-de-cuapa-ni6545"
+    },
+    "code": {
+      "id": "NI6545",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.271",
+      "lon": "-85.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0535",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Macuelizo",
+      "en": "Macuelizo",
+      "slug": "macuelizo-ni0535"
+    },
+    "code": {
+      "id": "NI0535",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.682",
+      "lon": "-86.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Paz de Carazo",
+      "en": "La Paz de Carazo",
+      "slug": "la-paz-de-carazo-ni7530"
+    },
+    "code": {
+      "id": "NI7530",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.819",
+      "lon": "-86.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Altagracia",
+      "en": "Altagracia",
+      "slug": "altagracia-ni8030"
+    },
+    "code": {
+      "id": "NI8030",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.498",
+      "lon": "-85.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6550",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Coral",
+      "en": "El Coral",
+      "slug": "el-coral-ni6550"
+    },
+    "code": {
+      "id": "NI6550",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.919",
+      "lon": "-84.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santo Domingo",
+      "en": "Santo Domingo",
+      "slug": "santo-domingo-ni6520"
+    },
+    "code": {
+      "id": "NI6520",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.371",
+      "lon": "-84.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9125",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Waslala",
+      "en": "Waslala",
+      "slug": "waslala-ni9125"
+    },
+    "code": {
+      "id": "NI9125",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.376",
+      "lon": "-85.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0545",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ocotal",
+      "en": "Ocotal",
+      "slug": "ocotal-ni0545"
+    },
+    "code": {
+      "id": "NI0545",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.642",
+      "lon": "-86.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Río Blanco",
+      "en": "Rio Blanco",
+      "slug": "rio-blanco-ni4010"
+    },
+    "code": {
+      "id": "NI4010",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.997",
+      "lon": "-85.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Viejo",
+      "en": "El Viejo",
+      "slug": "el-viejo-ni3025"
+    },
+    "code": {
+      "id": "NI3025",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.822",
+      "lon": "-87.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nandaime",
+      "en": "Nandaime",
+      "slug": "nandaime-ni7020"
+    },
+    "code": {
+      "id": "NI7020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI70",
+      "level": 1,
+      "name": {
+        "local": "Granada",
+        "en": "Granada",
+        "slug": "granada-ni70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI70",
+        "level": 1,
+        "name": {
+          "local": "Granada",
+          "en": "Granada",
+          "slug": "granada-ni70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.713",
+      "lon": "-86.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Nicolás",
+      "en": "San Nicolas",
+      "slug": "san-nicolas-ni2530"
+    },
+    "code": {
+      "id": "NI2530",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI25",
+        "level": 1,
+        "name": {
+          "local": "Estelí",
+          "en": "Esteli",
+          "slug": "esteli-ni25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.927",
+      "lon": "-86.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8525",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Castillo",
+      "en": "El Castillo",
+      "slug": "el-castillo-ni8525"
+    },
+    "code": {
+      "id": "NI8525",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI85",
+      "level": 1,
+      "name": {
+        "local": "Río San Juan",
+        "en": "Rio San Juan",
+        "slug": "rio-san-juan-ni85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI85",
+        "level": 1,
+        "name": {
+          "local": "Río San Juan",
+          "en": "Rio San Juan",
+          "slug": "rio-san-juan-ni85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.091",
+      "lon": "-84.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Carlos",
+      "en": "San Carlos",
+      "slug": "san-carlos-ni8520"
+    },
+    "code": {
+      "id": "NI8520",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI85",
+      "level": 1,
+      "name": {
+        "local": "Río San Juan",
+        "en": "Rio San Juan",
+        "slug": "rio-san-juan-ni85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI85",
+        "level": 1,
+        "name": {
+          "local": "Río San Juan",
+          "en": "Rio San Juan",
+          "slug": "rio-san-juan-ni85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.178",
+      "lon": "-84.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Morazán",
+      "en": "Puerto Morazan",
+      "slug": "puerto-morazan-ni3030"
+    },
+    "code": {
+      "id": "NI3030",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.818",
+      "lon": "-87.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0540",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa María",
+      "en": "Santa Maria",
+      "slug": "santa-maria-ni0540"
+    },
+    "code": {
+      "id": "NI0540",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.719",
+      "lon": "-86.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6540",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villa Sandino",
+      "en": "Villa Sandino",
+      "slug": "villa-sandino-ni6540"
+    },
+    "code": {
+      "id": "NI6540",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.05",
+      "lon": "-84.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Pedro de Lóvago",
+      "en": "San Pedro de Lovago",
+      "slug": "san-pedro-de-lovago-ni6530"
+    },
+    "code": {
+      "id": "NI6530",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.137",
+      "lon": "-85.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0550",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ciudad Antigua",
+      "en": "Ciudad Antigua",
+      "slug": "ciudad-antigua-ni0550"
+    },
+    "code": {
+      "id": "NI0550",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.648",
+      "lon": "-86.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3535",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Quezalguaque",
+      "en": "Quezalguaque",
+      "slug": "quezalguaque-ni3535"
+    },
+    "code": {
+      "id": "NI3535",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.55",
+      "lon": "-86.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7540",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Conquista",
+      "en": "La Conquista",
+      "slug": "la-conquista-ni7540"
+    },
+    "code": {
+      "id": "NI7540",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.715",
+      "lon": "-86.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Masatepe",
+      "en": "Masatepe",
+      "slug": "masatepe-ni6025"
+    },
+    "code": {
+      "id": "NI6025",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI60",
+      "level": 1,
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI60",
+        "level": 1,
+        "name": {
+          "local": "Masaya",
+          "en": "Masaya",
+          "slug": "masaya-ni60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.901",
+      "lon": "-86.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3045",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chinandega",
+      "en": "Chinandega",
+      "slug": "chinandega-ni3045"
+    },
+    "code": {
+      "id": "NI3045",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.697",
+      "lon": "-86.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Marcos",
+      "en": "San Marcos",
+      "slug": "san-marcos-ni7505"
+    },
+    "code": {
+      "id": "NI7505",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.883",
+      "lon": "-86.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6535",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Acoyapa",
+      "en": "Acoyapa",
+      "slug": "acoyapa-ni6535"
+    },
+    "code": {
+      "id": "NI6535",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI65",
+      "level": 1,
+      "name": {
+        "local": "Chontales",
+        "en": "Chontales",
+        "slug": "chontales-ni65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI65",
+        "level": 1,
+        "name": {
+          "local": "Chontales",
+          "en": "Chontales",
+          "slug": "chontales-ni65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.835",
+      "lon": "-85.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Sebastián de Yalí",
+      "en": "San Sebastian de Yalí",
+      "slug": "san-sebastian-de-yali-ni1025"
+    },
+    "code": {
+      "id": "NI1025",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.376",
+      "lon": "-86.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rancho Grande",
+      "en": "Rancho Grande",
+      "slug": "rancho-grande-ni4005"
+    },
+    "code": {
+      "id": "NI4005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.213",
+      "lon": "-85.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5500",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mateare",
+      "en": "Mateare",
+      "slug": "mateare-ni5500"
+    },
+    "code": {
+      "id": "NI5500",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.201",
+      "lon": "-86.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6035",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Catarina",
+      "en": "Catarina",
+      "slug": "catarina-ni6035"
+    },
+    "code": {
+      "id": "NI6035",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI60",
+      "level": 1,
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI60",
+        "level": 1,
+        "name": {
+          "local": "Masaya",
+          "en": "Masaya",
+          "slug": "masaya-ni60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.929",
+      "lon": "-86.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9350",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Ayote",
+      "en": "El Ayote",
+      "slug": "el-ayote-ni9350"
+    },
+    "code": {
+      "id": "NI9350",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.535",
+      "lon": "-84.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pueblo Nuevo",
+      "en": "Pueblo Nuevo",
+      "slug": "pueblo-nuevo-ni2505"
+    },
+    "code": {
+      "id": "NI2505",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI25",
+        "level": 1,
+        "name": {
+          "local": "Estelí",
+          "en": "Esteli",
+          "slug": "esteli-ni25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.351",
+      "lon": "-86.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8050",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cárdenas",
+      "en": "Cardenas\n",
+      "slug": "cardenas-ni8050"
+    },
+    "code": {
+      "id": "NI8050",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.154",
+      "lon": "-85.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9316",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Tortuguero",
+      "en": "El Tortuguero",
+      "slug": "el-tortuguero-ni9316"
+    },
+    "code": {
+      "id": "NI9316",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.706",
+      "lon": "-84.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Pedro del Norte",
+      "en": "San Pedro del Norte",
+      "slug": "san-pedro-del-norte-ni3005"
+    },
+    "code": {
+      "id": "NI3005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.27",
+      "lon": "-86.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tisma",
+      "en": "Tisma",
+      "slug": "tisma-ni6015"
+    },
+    "code": {
+      "id": "NI6015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI60",
+      "level": 1,
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI60",
+        "level": 1,
+        "name": {
+          "local": "Masaya",
+          "en": "Masaya",
+          "slug": "masaya-ni60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.086",
+      "lon": "-86.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Matagalpa",
+      "en": "Matagalpa",
+      "slug": "matagalpa-ni4030"
+    },
+    "code": {
+      "id": "NI4030",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.93",
+      "lon": "-85.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3055",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Corinto",
+      "en": "Corinto",
+      "slug": "corinto-ni3055"
+    },
+    "code": {
+      "id": "NI3055",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.485",
+      "lon": "-87.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4050",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Esquipulas",
+      "en": "Esquipulas",
+      "slug": "esquipulas-ni4050"
+    },
+    "code": {
+      "id": "NI4050",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.706",
+      "lon": "-85.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6040",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan de Oriente",
+      "en": "San Juan de Oriente",
+      "slug": "san-juan-de-oriente-ni6040"
+    },
+    "code": {
+      "id": "NI6040",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI60",
+      "level": 1,
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI60",
+        "level": 1,
+        "name": {
+          "local": "Masaya",
+          "en": "Masaya",
+          "slug": "masaya-ni60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.895",
+      "lon": "-86.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI0560",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Wiwilí de Nueva Segovia",
+      "en": "Wiwili de Nueva Segovia",
+      "slug": "wiwili-de-nueva-segovia-ni0560"
+    },
+    "code": {
+      "id": "NI0560",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI05",
+        "level": 1,
+        "name": {
+          "local": "Nueva Segovia",
+          "en": "Nueva Segovia",
+          "slug": "nueva-segovia-ni05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.68",
+      "lon": "-85.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Moyogalpa",
+      "en": "Moyogalpa",
+      "slug": "moyogalpa-ni8025"
+    },
+    "code": {
+      "id": "NI8025",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.532",
+      "lon": "-85.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3540",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "León",
+      "en": "Leon",
+      "slug": "leon-ni3540"
+    },
+    "code": {
+      "id": "NI3540",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.36",
+      "lon": "-86.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9315",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Laguna de Perlas",
+      "en": "Laguna de Perlas",
+      "slug": "laguna-de-perlas-ni9315"
+    },
+    "code": {
+      "id": "NI9315",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.554",
+      "lon": "-83.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan de Limay",
+      "en": "San Juan de Limay",
+      "slug": "san-juan-de-limay-ni2520"
+    },
+    "code": {
+      "id": "NI2520",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI25",
+        "level": 1,
+        "name": {
+          "local": "Estelí",
+          "en": "Esteli",
+          "slug": "esteli-ni25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.199",
+      "lon": "-86.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2525",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Trinidad",
+      "en": "La Trinidad",
+      "slug": "la-trinidad-ni2525"
+    },
+    "code": {
+      "id": "NI2525",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI25",
+        "level": 1,
+        "name": {
+          "local": "Estelí",
+          "en": "Esteli",
+          "slug": "esteli-ni25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.011",
+      "lon": "-86.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Palacagüina",
+      "en": "Palacaguina",
+      "slug": "palacaguina-ni2025"
+    },
+    "code": {
+      "id": "NI2025",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.458",
+      "lon": "-86.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Concordia",
+      "en": "La Concordia",
+      "slug": "la-concordia-ni1030"
+    },
+    "code": {
+      "id": "NI1030",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.195",
+      "lon": "-86.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Rafael del Norte",
+      "en": "San Rafael del Norte",
+      "slug": "san-rafael-del-norte-ni1020"
+    },
+    "code": {
+      "id": "NI1020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.233",
+      "lon": "-86.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jinotepe",
+      "en": "Jinotepe",
+      "slug": "jinotepe-ni7510"
+    },
+    "code": {
+      "id": "NI7510",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI75",
+        "level": 1,
+        "name": {
+          "local": "Carazo",
+          "en": "Carazo",
+          "slug": "carazo-ni75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.726",
+      "lon": "-86.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Potosí",
+      "en": "Potosi",
+      "slug": "potosi-ni8015"
+    },
+    "code": {
+      "id": "NI8015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.555",
+      "lon": "-85.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3050",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Realejo",
+      "en": "El Realejo",
+      "slug": "el-realejo-ni3050"
+    },
+    "code": {
+      "id": "NI3050",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.559",
+      "lon": "-87.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Diriomo",
+      "en": "Diriomo",
+      "slug": "diriomo-ni7010"
+    },
+    "code": {
+      "id": "NI7010",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI70",
+      "level": 1,
+      "name": {
+        "local": "Granada",
+        "en": "Granada",
+        "slug": "granada-ni70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI70",
+        "level": 1,
+        "name": {
+          "local": "Granada",
+          "en": "Granada",
+          "slug": "granada-ni70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.847",
+      "lon": "-86.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5545",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Crucero",
+      "en": "El Crucero",
+      "slug": "el-crucero-ni5545"
+    },
+    "code": {
+      "id": "NI5545",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.994",
+      "lon": "-86.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4035",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Ramón",
+      "en": "San Ramon",
+      "slug": "san-ramon-ni4035"
+    },
+    "code": {
+      "id": "NI4035",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.914",
+      "lon": "-85.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Boaco",
+      "en": "Boaco",
+      "slug": "boaco-ni5010"
+    },
+    "code": {
+      "id": "NI5010",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI50",
+        "level": 1,
+        "name": {
+          "local": "Boaco",
+          "en": "Boaco",
+          "slug": "boaco-ni50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.557",
+      "lon": "-85.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4045",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Muy Muy",
+      "en": "Muy Muy",
+      "slug": "muy-muy-ni4045"
+    },
+    "code": {
+      "id": "NI4045",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.756",
+      "lon": "-85.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Sauce",
+      "en": "El Sauce",
+      "slug": "el-sauce-ni3510"
+    },
+    "code": {
+      "id": "NI3510",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.885",
+      "lon": "-86.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3550",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nagarote",
+      "en": "Nagarote",
+      "slug": "nagarote-ni3550"
+    },
+    "code": {
+      "id": "NI3550",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI35",
+      "level": 1,
+      "name": {
+        "local": "León",
+        "en": "Leon",
+        "slug": "leon-ni35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI35",
+        "level": 1,
+        "name": {
+          "local": "León",
+          "en": "Leon",
+          "slug": "leon-ni35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.154",
+      "lon": "-86.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9312",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Desembocadura de Río Grande",
+      "en": "Desembocadura de Rio Grande",
+      "slug": "desembocadura-de-rio-grande-ni9312"
+    },
+    "code": {
+      "id": "NI9312",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.031",
+      "lon": "-83.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI7015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Granada",
+      "en": "Granada",
+      "slug": "granada-ni7015"
+    },
+    "code": {
+      "id": "NI7015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI70",
+      "level": 1,
+      "name": {
+        "local": "Granada",
+        "en": "Granada",
+        "slug": "granada-ni70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI70",
+        "level": 1,
+        "name": {
+          "local": "Granada",
+          "en": "Granada",
+          "slug": "granada-ni70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.739",
+      "lon": "-85.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5525",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Managua",
+      "en": "Managua",
+      "slug": "managua-ni5525"
+    },
+    "code": {
+      "id": "NI5525",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI55",
+        "level": 1,
+        "name": {
+          "local": "Managua",
+          "en": "Managua",
+          "slug": "managua-ni55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.098",
+      "lon": "-86.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9335",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Corn Island",
+      "en": "Corn Island",
+      "slug": "corn-island-ni9335"
+    },
+    "code": {
+      "id": "NI9335",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI93",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma de la Costa Caribe Sur",
+        "en": "Region Autonoma de la Costa Caribe Sur",
+        "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI93",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma de la Costa Caribe Sur",
+          "en": "Region Autonoma de la Costa Caribe Sur",
+          "slug": "region-autonoma-de-la-costa-caribe-sur-ni93"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.162",
+      "lon": "-83.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI1012",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José de Bocay",
+      "en": "San Jose de Bocay",
+      "slug": "san-jose-de-bocay-ni1012"
+    },
+    "code": {
+      "id": "NI1012",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI10",
+      "level": 1,
+      "name": {
+        "local": "Jinotega",
+        "en": "Jinotega",
+        "slug": "jinotega-ni10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI10",
+        "level": 1,
+        "name": {
+          "local": "Jinotega",
+          "en": "Jinotega",
+          "slug": "jinotega-ni10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.04",
+      "lon": "-85.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI9110",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Cabezas",
+      "en": "Puerto Cabezas",
+      "slug": "puerto-cabezas-ni9110"
+    },
+    "code": {
+      "id": "NI9110",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI91",
+      "level": 1,
+      "name": {
+        "local": "Región Autónoma Costa Caribe Norte",
+        "en": "Region Autonoma Costa Caribe Norte",
+        "slug": "region-autonoma-costa-caribe-norte-ni91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI91",
+        "level": 1,
+        "name": {
+          "local": "Región Autónoma Costa Caribe Norte",
+          "en": "Region Autonoma Costa Caribe Norte",
+          "slug": "region-autonoma-costa-caribe-norte-ni91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.166",
+      "lon": "-83.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2515",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Estelí",
+      "en": "Esteli",
+      "slug": "esteli-ni2515"
+    },
+    "code": {
+      "id": "NI2515",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI25",
+        "level": 1,
+        "name": {
+          "local": "Estelí",
+          "en": "Esteli",
+          "slug": "esteli-ni25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.138",
+      "lon": "-86.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI6010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Masaya",
+      "en": "Masaya",
+      "slug": "masaya-ni6010"
+    },
+    "code": {
+      "id": "NI6010",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI60",
+      "level": 1,
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI60",
+        "level": 1,
+        "name": {
+          "local": "Masaya",
+          "en": "Masaya",
+          "slug": "masaya-ni60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.027",
+      "lon": "-86.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI3020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santo Tomás del Norte",
+      "en": "Santo Tomas del Norte",
+      "slug": "santo-tomas-del-norte-ni3020"
+    },
+    "code": {
+      "id": "NI3020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI30",
+      "level": 1,
+      "name": {
+        "local": "Chinandega",
+        "en": "Chinandega",
+        "slug": "chinandega-ni30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI30",
+        "level": 1,
+        "name": {
+          "local": "Chinandega",
+          "en": "Chinandega",
+          "slug": "chinandega-ni30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.185",
+      "lon": "-86.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI5015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Camoapa",
+      "en": "Camoapa",
+      "slug": "camoapa-ni5015"
+    },
+    "code": {
+      "id": "NI5015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI50",
+      "level": 1,
+      "name": {
+        "local": "Boaco",
+        "en": "Boaco",
+        "slug": "boaco-ni50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI50",
+        "level": 1,
+        "name": {
+          "local": "Boaco",
+          "en": "Boaco",
+          "slug": "boaco-ni50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.556",
+      "lon": "-85.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tola",
+      "en": "Tola",
+      "slug": "tola-ni8005"
+    },
+    "code": {
+      "id": "NI8005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.443",
+      "lon": "-85.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8035",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Jorge",
+      "en": "San Jorge",
+      "slug": "san-jorge-ni8035"
+    },
+    "code": {
+      "id": "NI8035",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.422",
+      "lon": "-85.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI4060",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Terrabona",
+      "en": "Terrabona",
+      "slug": "terrabona-ni4060"
+    },
+    "code": {
+      "id": "NI4060",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI40",
+        "level": 1,
+        "name": {
+          "local": "Matagalpa",
+          "en": "Matagalpa",
+          "slug": "matagalpa-ni40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.725",
+      "lon": "-85.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2045",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José de Cusmapa",
+      "en": "San Jose de Cusmapa",
+      "slug": "san-jose-de-cusmapa-ni2045"
+    },
+    "code": {
+      "id": "NI2045",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.259",
+      "lon": "-86.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2035",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Lucas",
+      "en": "San Lucas",
+      "slug": "san-lucas-ni2035"
+    },
+    "code": {
+      "id": "NI2035",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.397",
+      "lon": "-86.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Condega",
+      "en": "Condega",
+      "slug": "condega-ni2510"
+    },
+    "code": {
+      "id": "NI2510",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI25",
+      "level": 1,
+      "name": {
+        "local": "Estelí",
+        "en": "Esteli",
+        "slug": "esteli-ni25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI25",
+        "level": 1,
+        "name": {
+          "local": "Estelí",
+          "en": "Esteli",
+          "slug": "esteli-ni25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.341",
+      "lon": "-86.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI2015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Telpaneca",
+      "en": "Telpaneca",
+      "slug": "telpaneca-ni2015"
+    },
+    "code": {
+      "id": "NI2015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI20",
+      "level": 1,
+      "name": {
+        "local": "Madriz",
+        "en": "Madriz",
+        "slug": "madriz-ni20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI20",
+        "level": 1,
+        "name": {
+          "local": "Madriz",
+          "en": "Madriz",
+          "slug": "madriz-ni20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.508",
+      "lon": "-86.271"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

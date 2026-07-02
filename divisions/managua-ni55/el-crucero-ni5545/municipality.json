@@ -1,0 +1,45 @@
+{
+  "id": "NI5545",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Crucero",
+    "en": "El Crucero",
+    "slug": "el-crucero-ni5545"
+  },
+  "code": {
+    "id": "NI5545",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI55",
+    "level": 1,
+    "name": {
+      "local": "Managua",
+      "en": "Managua",
+      "slug": "managua-ni55"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI55",
+      "level": 1,
+      "name": {
+        "local": "Managua",
+        "en": "Managua",
+        "slug": "managua-ni55"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.994",
+    "lon": "-86.356"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "NI4045",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Muy Muy",
+    "en": "Muy Muy",
+    "slug": "muy-muy-ni4045"
+  },
+  "code": {
+    "id": "NI4045",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI40",
+    "level": 1,
+    "name": {
+      "local": "Matagalpa",
+      "en": "Matagalpa",
+      "slug": "matagalpa-ni40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI40",
+      "level": 1,
+      "name": {
+        "local": "Matagalpa",
+        "en": "Matagalpa",
+        "slug": "matagalpa-ni40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.756",
+    "lon": "-85.576"
+  },
+  "metadata": {},
+  "source": {}
+}

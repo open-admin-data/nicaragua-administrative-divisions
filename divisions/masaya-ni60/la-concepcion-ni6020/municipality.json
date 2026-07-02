@@ -1,0 +1,45 @@
+{
+  "id": "NI6020",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Concepción",
+    "en": "La Concepcion",
+    "slug": "la-concepcion-ni6020"
+  },
+  "code": {
+    "id": "NI6020",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI60",
+    "level": 1,
+    "name": {
+      "local": "Masaya",
+      "en": "Masaya",
+      "slug": "masaya-ni60"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI60",
+      "level": 1,
+      "name": {
+        "local": "Masaya",
+        "en": "Masaya",
+        "slug": "masaya-ni60"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.956",
+    "lon": "-86.23"
+  },
+  "metadata": {},
+  "source": {}
+}

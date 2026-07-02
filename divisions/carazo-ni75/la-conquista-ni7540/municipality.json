@@ -1,0 +1,45 @@
+{
+  "id": "NI7540",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Conquista",
+    "en": "La Conquista",
+    "slug": "la-conquista-ni7540"
+  },
+  "code": {
+    "id": "NI7540",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI75",
+    "level": 1,
+    "name": {
+      "local": "Carazo",
+      "en": "Carazo",
+      "slug": "carazo-ni75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI75",
+      "level": 1,
+      "name": {
+        "local": "Carazo",
+        "en": "Carazo",
+        "slug": "carazo-ni75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.715",
+    "lon": "-86.19"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "NI0525",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Mozonte",
+    "en": "Mozonte",
+    "slug": "mozonte-ni0525"
+  },
+  "code": {
+    "id": "NI0525",
+    "iso": null
+  },
+  "parent": {
+    "id": "NI05",
+    "level": 1,
+    "name": {
+      "local": "Nueva Segovia",
+      "en": "Nueva Segovia",
+      "slug": "nueva-segovia-ni05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "NI05",
+      "level": 1,
+      "name": {
+        "local": "Nueva Segovia",
+        "en": "Nueva Segovia",
+        "slug": "nueva-segovia-ni05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.678",
+    "lon": "-86.413"
+  },
+  "metadata": {},
+  "source": {}
+}

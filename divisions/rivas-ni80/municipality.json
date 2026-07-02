@@ -1,0 +1,452 @@
+[
+  {
+    "id": "NI8030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Altagracia",
+      "en": "Altagracia",
+      "slug": "altagracia-ni8030"
+    },
+    "code": {
+      "id": "NI8030",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.498",
+      "lon": "-85.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Belén",
+      "en": "Belen",
+      "slug": "belen-ni8010"
+    },
+    "code": {
+      "id": "NI8010",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.548",
+      "lon": "-85.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-ni8020"
+    },
+    "code": {
+      "id": "NI8020",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.58",
+      "lon": "-85.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8050",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cárdenas",
+      "en": "Cardenas\n",
+      "slug": "cardenas-ni8050"
+    },
+    "code": {
+      "id": "NI8050",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.154",
+      "lon": "-85.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Moyogalpa",
+      "en": "Moyogalpa",
+      "slug": "moyogalpa-ni8025"
+    },
+    "code": {
+      "id": "NI8025",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.532",
+      "lon": "-85.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Potosí",
+      "en": "Potosi",
+      "slug": "potosi-ni8015"
+    },
+    "code": {
+      "id": "NI8015",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.555",
+      "lon": "-85.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8040",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rivas",
+      "en": "Rivas",
+      "slug": "rivas-ni8040"
+    },
+    "code": {
+      "id": "NI8040",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.343",
+      "lon": "-85.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8035",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Jorge",
+      "en": "San Jorge",
+      "slug": "san-jorge-ni8035"
+    },
+    "code": {
+      "id": "NI8035",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.422",
+      "lon": "-85.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8045",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan del Sur",
+      "en": "San Juan del Sur",
+      "slug": "san-juan-del-sur-ni8045"
+    },
+    "code": {
+      "id": "NI8045",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.215",
+      "lon": "-85.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "NI8005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tola",
+      "en": "Tola",
+      "slug": "tola-ni8005"
+    },
+    "code": {
+      "id": "NI8005",
+      "iso": null
+    },
+    "parent": {
+      "id": "NI80",
+      "level": 1,
+      "name": {
+        "local": "Rivas",
+        "en": "Rivas",
+        "slug": "rivas-ni80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "NI80",
+        "level": 1,
+        "name": {
+          "local": "Rivas",
+          "en": "Rivas",
+          "slug": "rivas-ni80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.443",
+      "lon": "-85.991"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

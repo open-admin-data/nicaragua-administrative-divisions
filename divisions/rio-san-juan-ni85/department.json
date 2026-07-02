@@ -1,0 +1,33 @@
+{
+  "id": "NI85",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Río San Juan",
+    "en": "Rio San Juan",
+    "slug": "rio-san-juan-ni85"
+  },
+  "code": {
+    "id": "NI85",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.295",
+    "lon": "-84.586"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ni/departments/rio-san-juan-ni85/",
+    "api": "https://openadmindata.org/api/ni/"
+  }
+}
