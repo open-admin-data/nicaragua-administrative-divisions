@@ -9,7 +9,7 @@
 - Total departments: 17
 - Total municipalitys: 153
 - Coordinates: included (all levels)
-- Last updated: 2026-07-02
+- Last updated: 2026-07-04
 - License: CC-BY-4.0
 
 ## Aggregate Data Files

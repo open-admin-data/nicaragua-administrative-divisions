@@ -3,7 +3,7 @@
 > 8 municipalitys
 > Code: NI10
 > Coordinates: 13.804, -85.394
-> Last updated: 2026-07-02. License: CC-BY-4.0.
+> Last updated: 2026-07-04. License: CC-BY-4.0.
 
 ## Municipalitys
 

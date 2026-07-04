@@ -3,7 +3,7 @@
 > 6 municipalitys
 > Code: NI25
 > Coordinates: 13.146, -86.471
-> Last updated: 2026-07-02. License: CC-BY-4.0.
+> Last updated: 2026-07-04. License: CC-BY-4.0.
 
 ## Municipalitys
 

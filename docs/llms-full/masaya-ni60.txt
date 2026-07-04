@@ -3,7 +3,7 @@
 > 9 municipalitys
 > Code: NI60
 > Coordinates: 11.994, -86.088
-> Last updated: 2026-07-02. License: CC-BY-4.0.
+> Last updated: 2026-07-04. License: CC-BY-4.0.
 
 ## Municipalitys
 

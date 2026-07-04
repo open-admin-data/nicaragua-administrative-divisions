@@ -3,7 +3,7 @@
 > 10 municipalitys
 > Code: NI65
 > Coordinates: 12.136, -85.199
-> Last updated: 2026-07-02. License: CC-BY-4.0.
+> Last updated: 2026-07-04. License: CC-BY-4.0.
 
 ## Municipalitys
 

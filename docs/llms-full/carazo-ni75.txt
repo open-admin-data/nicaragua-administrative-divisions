@@ -3,7 +3,7 @@
 > 8 municipalitys
 > Code: NI75
 > Coordinates: 11.736, -86.27
-> Last updated: 2026-07-02. License: CC-BY-4.0.
+> Last updated: 2026-07-04. License: CC-BY-4.0.
 
 ## Municipalitys
 

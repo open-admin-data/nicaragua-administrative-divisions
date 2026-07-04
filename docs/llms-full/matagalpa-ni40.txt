@@ -3,7 +3,7 @@
 > 13 municipalitys
 > Code: NI40
 > Coordinates: 12.94, -85.696
-> Last updated: 2026-07-02. License: CC-BY-4.0.
+> Last updated: 2026-07-04. License: CC-BY-4.0.
 
 ## Municipalitys
 

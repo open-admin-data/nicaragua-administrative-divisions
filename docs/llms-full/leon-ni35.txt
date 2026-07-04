@@ -3,7 +3,7 @@
 > 10 municipalitys
 > Code: NI35
 > Coordinates: 12.558, -86.647
-> Last updated: 2026-07-02. License: CC-BY-4.0.
+> Last updated: 2026-07-04. License: CC-BY-4.0.
 
 ## Municipalitys
 
